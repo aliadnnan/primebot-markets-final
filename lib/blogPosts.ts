@@ -2603,6 +2603,60 @@ export const BLOG_POSTS: BlogPost[] = [
       { type: 'p', text: 'One backup habit protects you from the most common support call we receive: a trader who rebuilt a computer and cannot remember the settings that were working. Save the .set file every time you change a setting, keep one copy off the computer, and keep a second copy with a different name after any change that works well. And remember that every product video on this site is demo footage — we never publish fake profit screenshots, and our WhatsApp support will tell you plainly if a setting is too aggressive for your account. A bot is only as good as its setup, and a backed-up setup is one you never have to rebuild from memory.' },
     ],
   },
+  {
+    blog: 'trading',
+    slug: 'gold-pips-points-explained-xauusd',
+    title: 'Gold Pips and Points Explained: How Much Is One Point of XAUUSD Worth?',
+    excerpt:
+      'Traders say gold moved 300 pips, but what is that in dollars? Points, pips and the money value of each move on XAUUSD, explained with simple numbers.',
+    category: 'Trading Basics',
+    date: '2026-11-29',
+    readMins: 6,
+    content: [
+      { type: 'p', text: 'Open any trading chat and you will see it: gold moved 200 pips today, or a trader took 50 pips from the London session. It sounds precise, but many beginners have no idea what a pip on gold is actually worth in dollars. That gap matters, because the pip is the bridge between the chart and your money — and if you do not know what one pip costs, you do not really know what you are risking.' },
+      { type: 'h2', text: 'What is a point on gold?' },
+      { type: 'p', text: 'On MetaTrader, gold is quoted to two decimal places — for example 2,650.00. The smallest step the price can move, one cent or $0.01, is called one point. A move from 2,650.00 to 2,651.00 is therefore 100 points. Points are the most exact way to describe a gold move, because they match the quote on your screen.' },
+      { type: 'h2', text: 'What is a pip, then?' },
+      { type: 'p', text: 'On gold, a pip is usually ten points — a $0.10 move. The same move from 2,650.00 to 2,651.00 is 10 pips, or 100 points. The confusion comes from forex, where a pip is the fourth decimal place on most pairs. Gold is quoted to only two decimals, so its pip is bigger. Traders and brokers sometimes use the two words loosely, so when someone says pips, check whether they mean 10-point pips or single points before you copy their numbers.' },
+      { type: 'h2', text: 'What one point is worth in money' },
+      { type: 'list', items: [
+        '0.01 lot: one point is worth about $0.01, so a $1 move is about $1 of profit or loss.',
+        '0.10 lot: one point is worth about $0.10, so a $1 move is about $10.',
+        '1.00 lot: one point is worth about $1, so a $1 move is about $100.',
+        'The pattern is simple: multiply the point value by your lot size. The market move is the same for everyone — the lot size decides what it costs you.',
+      ] },
+      { type: 'h2', text: 'Why this matters for stops and targets' },
+      { type: 'p', text: 'A stop loss of 100 points sounds small, but on a 1.00 lot it risks about $100, while on a 0.01 lot it risks about $1. Beginners who set stops in points without checking the lot size often risk far more than they intended. Before every trade, convert the distance into dollars: points multiplied by the value of one point at your lot size. If the dollar number surprises you, the lot size is wrong, not the stop.' },
+      { type: 'p', text: 'Learn the maths before you increase size. Gold can move 100 points in minutes around news, and the only difference between a lesson and a loss is whether you knew what those points were worth. Trading carries risk, and no unit of measurement removes it — but knowing your pips and points means the risk you take is a choice, not an accident.' },
+    ],
+  },
+  {
+    blog: 'sales',
+    slug: 'primebot-recovery-settings-explained',
+    title: 'PrimeBot Recovery Settings Explained: Start Lot, Multiplier and Basket Close',
+    excerpt:
+      'When a trade moves against your bot, three settings decide what happens next. How the start lot, multiplier and basket close work together — and how to learn them safely.',
+    category: 'Product News',
+    date: '2026-11-29',
+    readMins: 6,
+    content: [
+      { type: 'p', text: 'Every trading bot meets losing trades. What separates a calm account from a stressed one is often not the entry, but what the bot does next. PrimeBot handles a losing position with recovery settings, and three of them matter most: the start lot, the multiplier, and the basket close. Here is what each one does, in plain words.' },
+      { type: 'h2', text: 'Start lot: the size of the first trade' },
+      { type: 'p', text: 'The start lot is the size of the first trade in a sequence. Most buyers begin at 0.01, especially on a cent account, because every trade that follows builds from this number. A small start lot keeps the whole sequence affordable. A large start lot multiplies everything after it, so it is the single most important number to get right before you go live.' },
+      { type: 'h2', text: 'Multiplier: how the next trade grows' },
+      { type: 'p', text: 'If the first trade moves against the bot, it can open a recovery trade sized by the multiplier. With a multiplier of two, the recovery trade is twice the size of the one before it. That is how the bot works a losing position back toward breakeven: a larger multiplier recovers faster but uses more margin and risks more, while a smaller multiplier is gentler but needs a bigger price move to recover. The honest note is that recovery is a tool, not a guarantee — in a strong one-way market, recovery trades add to the drawdown, which is exactly why the multiplier must match the account size.' },
+      { type: 'h2', text: 'Basket close: when the group exits together' },
+      { type: 'list', items: [
+        'Trades opened in one sequence are managed as a basket, not one by one.',
+        'When the combined profit of the basket reaches the basket target, the whole group closes together.',
+        'The target is set in your account units, so on a cent account it is read in cents, not dollars.',
+        'Once the basket closes, the bot starts fresh with a new first trade at the start lot.',
+      ] },
+      { type: 'h2', text: 'A safe way to learn these settings' },
+      { type: 'p', text: 'Change one setting at a time, on a demo or cent account, and watch a full losing cycle before judging it. A setting that looks good on a winning week can look very different after a week of recovery trades. The setup video for your bot shows exactly where each setting lives on the MT5 inputs tab, and our WhatsApp support will tell you plainly if a setting is too aggressive for your account size.' },
+      { type: 'p', text: 'Recovery settings are powerful because they automate decisions most traders make badly under pressure. Understand them before you go live, size them for the account you actually have, and remember that every product video on this site is demo footage — we never publish fake profit screenshots, and no setting can promise profit. The settings are yours to control; the market still does what it does.' },
+    ],
+  },
 ];
 export function postsFor(blog: BlogKind): BlogPost[] {
   return BLOG_POSTS.filter((p) => p.blog === blog).sort((a, b) =>
