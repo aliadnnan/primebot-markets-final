@@ -2657,6 +2657,66 @@ export const BLOG_POSTS: BlogPost[] = [
       { type: 'p', text: 'Recovery settings are powerful because they automate decisions most traders make badly under pressure. Understand them before you go live, size them for the account you actually have, and remember that every product video on this site is demo footage — we never publish fake profit screenshots, and no setting can promise profit. The settings are yours to control; the market still does what it does.' },
     ],
   },
+  {
+    blog: 'trading',
+    slug: 'gold-silver-correlation-explained',
+    title: 'Gold and Silver: Do They Move Together? Correlation Explained for Gold Traders',
+    excerpt:
+      'Gold and silver often rise and fall on the same days — but not always. What correlation means, why the two metals usually move together, and when they split apart.',
+    category: 'Trading Basics',
+    date: '2026-11-30',
+    readMins: 6,
+    content: [
+      { type: 'p', text: 'Watch gold and silver on the same day and a pattern shows up quickly: when gold jumps, silver often jumps too, and when gold slides, silver usually slides with it. Traders call this correlation — two markets moving in the same direction. It is a useful thing to understand, because many gold traders keep one eye on silver as a second opinion on their own chart.' },
+      { type: 'h2', text: 'What correlation actually means' },
+      { type: 'p', text: 'Correlation is simply a measure of how often two markets move together. A strong positive correlation means they rise and fall on the same days most of the time. Gold and silver have one of the strongest positive correlations in the metals market, often moving in the same direction on more than eight out of ten trading days. That does not mean they move by the same amount — silver usually moves further, in percentage terms, than gold on the same news.' },
+      { type: 'h2', text: 'Why the two metals usually move together' },
+      { type: 'list', items: [
+        'Both are priced in US dollars, so a weaker dollar tends to lift both at once.',
+        'Both react to the same news — interest rate decisions, inflation data and safe-haven demand move the whole precious metals group.',
+        'Both are traded as a store of value, so when investors look for safety, money often flows into both metals on the same day.',
+        'Silver is the smaller, thinner market, so the same wave of buying moves its price by a bigger percentage than gold.',
+      ] },
+      { type: 'h2', text: 'When gold and silver split apart' },
+      { type: 'p', text: 'The link is strong, but it is not a law. Silver is also an industrial metal — it goes into solar panels, electronics and electric vehicles — so strong factory or manufacturing news can lift silver while gold sits still. In a sharp panic, gold often rises as a safe haven while silver falls with industrial demand. And because silver is a smaller market, it can make wild, exaggerated moves on days when gold barely moves at all. A trader who assumes the two always agree will be caught out on exactly those days.' },
+      { type: 'h2', text: 'How gold traders use the silver chart' },
+      { type: 'list', items: [
+        'Confirmation: if gold breaks higher and silver breaks higher with it, the move has broader support than a gold-only breakout.',
+        'Warning: if gold makes a new high but silver refuses to follow, the move may be weaker than it looks.',
+        'Context: silver leading gold higher often signals a risk-on mood in metals, while gold leading alone often signals safe-haven buying.',
+        'Never a trade signal on its own: correlation is a background check, not an entry rule — always confirm with your own plan and risk limits.',
+      ] },
+      { type: 'p', text: 'Gold and silver are travelling companions, not twins. Most days they walk the same road, driven by the same dollar and the same news, and silver walks it faster. Knowing when they agree and when they part ways gives a gold trader one more piece of context before every trade — and context is what turns a chart reading into a decision. Trading carries risk, and no correlation removes it, but understanding the link between the two metals means fewer surprises on the days they disagree.' },
+    ],
+  },
+  {
+    blog: 'sales',
+    slug: 'how-to-contact-primebot-support-fast-help',
+    title: 'How to Get Help Fast: Contacting PrimeBot Support the Right Way',
+    excerpt:
+      'A stuck installation, a license question, a setting you are unsure about — here is how to reach PrimeBot support, what to include in your first message, and what to expect back.',
+    category: 'Product News',
+    date: '2026-11-30',
+    readMins: 5,
+    content: [
+      { type: 'p', text: 'Every trader hits a moment where the bot does something unexpected, a setting looks confusing, or an installation step does not match the screen. The difference between a five-minute fix and a lost afternoon is usually how the question is asked. Here is how PrimeBot support works, and how to get a useful answer on the first try.' },
+      { type: 'h2', text: 'The fastest way to reach support' },
+      { type: 'p', text: 'WhatsApp is the main support channel, and it is also the fastest — messages are answered during working hours, usually the same day. Keep the conversation in one thread instead of starting a new chat for every question, so the support team can see the history of your account and your earlier setup. If you bought through the website, mention that in your first message so your order can be found quickly.' },
+      { type: 'h2', text: 'What to include in your first message' },
+      { type: 'list', items: [
+        'Your name and the account number the bot is licensed to — support can check your license without it, but it takes longer.',
+        'Which bot you are using and which version, from the MT5 Navigator or the file name you received.',
+        'Exactly what happened, in one or two sentences: what you did, what you expected, and what you saw instead.',
+        'A screenshot of the MT5 Experts or Journal tab if there is an error — the error text tells support more than a description does.',
+        'What you already tried, so nobody asks you to repeat a step that did not work.',
+      ] },
+      { type: 'h2', text: 'What support can and cannot do' },
+      { type: 'p', text: 'Support can walk you through installation, check your license, explain a setting in plain words, and tell you honestly if a setting is too aggressive for your account size. What support cannot do is promise profits, recover losses from a trade, or change how the market moves. Every product video on this site is demo footage, and we never publish fake profit screenshots — the same honesty applies in support: if a setting is risky for your account, you will be told so plainly.' },
+      { type: 'h2', text: 'Before you message: two quick checks' },
+      { type: 'p', text: 'First, check the Experts and Journal tabs in MT5 — most installation problems print a clear error there, and copying that error into your message often gets you an answer in minutes. Second, check the blog: the setup guide, the troubleshooting checklist and the settings explainer answer the most common questions, with screenshots, before you ever need to wait for a reply.' },
+      { type: 'p', text: 'Good support starts with a good question. Give the team your account number, the exact error, and one screenshot, and most problems are solved in a single exchange — leaving you free to get back to the part that matters: running the bot on a setup you understand.' },
+    ],
+  },
 ];
 export function postsFor(blog: BlogKind): BlogPost[] {
   return BLOG_POSTS.filter((p) => p.blog === blog).sort((a, b) =>
