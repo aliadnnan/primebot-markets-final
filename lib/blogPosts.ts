@@ -2717,6 +2717,61 @@ export const BLOG_POSTS: BlogPost[] = [
       { type: 'p', text: 'Good support starts with a good question. Give the team your account number, the exact error, and one screenshot, and most problems are solved in a single exchange — leaving you free to get back to the part that matters: running the bot on a setup you understand.' },
     ],
   },
+  {
+    blog: 'trading',
+    slug: 'hedging-explained-gold-traders-manage-risk',
+    title: 'What Is Hedging? How Gold Traders Use Opposite Positions to Manage Risk',
+    excerpt:
+      'A hedge is an opposite trade that softens the blow when gold moves against you. How hedging works on XAUUSD, when traders use it, and why it is a risk tool, not a profit trick.',
+    category: 'Trading Basics',
+    date: '2026-12-01',
+    readMins: 6,
+    content: [
+      { type: 'p', text: 'Every gold trader knows the feeling: a buy trade is open, the price turns, and the loss grows while you watch. Some traders close the trade and accept the loss. Others open a second trade in the opposite direction — a sell — to slow the damage while they decide what to do. That second, opposite trade is called a hedge, and it is one of the most misunderstood tools in trading.' },
+      { type: 'h2', text: 'What hedging actually means' },
+      { type: 'p', text: 'A hedge is a position opened in the opposite direction to an existing one, on the same market. If you are long one lot of gold and you open a short of one lot, the two positions cancel each other out: whatever one gains, the other loses. Your floating loss stops growing, because the account is locked at its current level. The hedge does not fix the loss — it freezes it, buying you time to think instead of forcing a panicked decision.' },
+      { type: 'h2', text: 'How gold traders use a hedge in practice' },
+      { type: 'list', items: [
+        'Around big news: a trader expecting a sharp move in either direction hedges before the release, then removes one side once the direction is clear.',
+        'During a losing sequence: instead of closing at a large loss, some traders hedge and wait for a retracement, then close the hedge when the price recovers.',
+        'Across correlated markets: a gold trader may hedge part of a long gold position with a short on silver, since the two metals usually move together.',
+        'To protect a winning trade: a trader who cannot watch the screen may hedge a profitable position before a risky event, instead of closing it and missing the rest of the move.',
+      ] },
+      { type: 'h2', text: 'The costs and limits of hedging' },
+      { type: 'p', text: 'Hedging is not free. Both positions pay the spread, and both can pay overnight swap charges, so a hedge that sits open for days quietly costs money. Margin is another limit: two opposite positions still use margin on most accounts, and some brokers net the positions instead of keeping them separate, which changes the maths entirely. And the hardest part is the exit — a hedge is easy to open and hard to close well. Close the wrong side first and the loss starts growing again, which is why many traders who hedge end up with two losing trades instead of one.' },
+      { type: 'h2', text: 'Hedging is not a way to avoid losses' },
+      { type: 'p', text: 'A common beginner mistake is treating a hedge as a magic trick that turns a losing trade into a winning one. It does not. A hedge only moves the decision to a later moment, at a cost. If the trade idea was wrong, the honest outcome is usually the same: the loss is taken, sooner or later. What hedging does well is prevent one bad moment — a news spike, a gap, a few minutes away from the screen — from becoming an account-ending loss.' },
+      { type: 'p', text: 'Before hedging on a live account, practise it on demo with small size, on a chart you already trade. Open the hedge, watch what the spread and swap do to it overnight, and practise closing each side separately. A hedge used with a plan is a risk tool. A hedge opened in panic is usually just a second trade you did not plan. Trading carries risk, and no technique — hedging included — removes it.' },
+    ],
+  },
+  {
+    blog: 'sales',
+    slug: 'primebot-refund-policy-explained',
+    title: 'PrimeBot Refund Policy Explained: What Happens If the Bot Is Not Right for You',
+    excerpt:
+      'Bought a bot and something feels wrong? How refund requests are handled, what support checks first, and what to include so your case is reviewed quickly and fairly.',
+    category: 'Product News',
+    date: '2026-12-01',
+    readMins: 5,
+    content: [
+      { type: 'p', text: 'Buying a trading bot is a real purchase, and it is fair to ask what happens if it does not work out. Maybe the bot does not fit your account, maybe the installation will not behave, or maybe you simply bought the wrong tier. Here is how refund requests work at PrimeBot, what support checks before answering, and how to give your request the best chance of a quick, fair review.' },
+      { type: 'h2', text: 'What support checks before a refund is discussed' },
+      { type: 'p', text: 'Most refund requests start as a technical problem, and support treats them that way first. Before any refund is considered, the team checks whether the bot was installed correctly, whether the license matches your account number, and whether the settings fit your account size and type. A surprising number of cases are solved at this step: a wrong account number, a missed step in the setup guide, or settings meant for a standard account running on a cent account. That is why the first reply to a refund request is usually a question, not a yes or a no.' },
+      { type: 'h2', text: 'How to make a refund request' },
+      { type: 'list', items: [
+        'Message support on WhatsApp from the same number or account you bought with, so your order can be found quickly.',
+        'Include your name, the account number the bot is licensed to, and which bot and version you bought.',
+        'Describe the problem in plain words: what you expected, what actually happened, and what you already tried.',
+        'Attach a screenshot of the MT5 Experts or Journal tab if there is an error — the error text tells support more than a description does.',
+        'Say clearly what you are asking for: help fixing the problem, a different bot tier, or a refund. A clear ask gets a clear answer.',
+      ] },
+      { type: 'h2', text: 'What is reviewed, and what is not promised' },
+      { type: 'p', text: 'Each request is reviewed on its own facts — when you bought, whether the bot was installed and used, and whether the problem is something support can fix. A bot that was never installed is a different case from one that ran for weeks. What no one can promise in advance is a refund for trading losses: a bot that followed its settings and lost money in a falling market did what it was built to do, and the market, not the product, caused the loss. Every product video on this site is demo footage, and we never publish fake profit screenshots — the same honesty applies here: a refund is a commercial decision on the facts of your case, not a guarantee attached to results.' },
+      { type: 'h2', text: 'The step most buyers skip' },
+      { type: 'p', text: 'The best protection is the step before you buy: read the buying guide, check the tier comparison, and ask support one question about your account before you pay. Buyers who do that almost never need a refund, because the bot they receive is the one their account actually needs. If you are unsure which tier fits your balance, message support first — a five-minute question before the purchase saves a long conversation afterwards.' },
+      { type: 'p', text: 'If you do need to ask, ask early, ask clearly, and include the details above. Support answers during working hours, usually the same day, and a complete first message is the fastest way to a decision — whatever that decision turns out to be.' },
+    ],
+  },
 ];
 export function postsFor(blog: BlogKind): BlogPost[] {
   return BLOG_POSTS.filter((p) => p.blog === blog).sort((a, b) =>
