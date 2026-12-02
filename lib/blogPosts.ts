@@ -2772,6 +2772,61 @@ export const BLOG_POSTS: BlogPost[] = [
       { type: 'p', text: 'If you do need to ask, ask early, ask clearly, and include the details above. Support answers during working hours, usually the same day, and a complete first message is the fastest way to a decision — whatever that decision turns out to be.' },
     ],
   },
+  {
+    blog: 'trading',
+    slug: 'trading-journal-gold-traders-record-every-trade',
+    title: 'How to Keep a Trading Journal: What Gold Traders Should Record After Every Trade',
+    excerpt:
+      'Memory is a bad record keeper. How a simple trading journal helps gold traders spot their own mistakes, repeat what works, and improve one decision at a time.',
+    category: 'Trading Basics',
+    date: '2026-12-02',
+    readMins: 6,
+    content: [
+      { type: 'p', text: 'Ask a gold trader why they took a trade last Tuesday and most will pause. They remember the result — a win or a loss — but not the reason, the plan, or what the chart looked like at the time. That is normal: memory keeps feelings, not facts. A trading journal fixes that. It is a simple written record of every trade, kept in your own words, and it is one of the cheapest ways a trader can improve without risking a single extra dollar.' },
+      { type: 'h2', text: 'Why a journal beats memory' },
+      { type: 'p', text: 'Trading decisions happen fast, and the brain rewrites them afterwards. A loss becomes \'bad luck\' and a win becomes \'skill\', even when the opposite was true. A journal written before and after each trade stops that rewriting, because the facts are already on the page. Over weeks, patterns appear that no single trade could show: the same entry mistake repeated five times, a strategy that only works in the London session, or a habit of moving the stop loss whenever a trade goes red. You cannot fix what you cannot see, and a journal is what makes it visible.' },
+      { type: 'h2', text: 'What to record after every trade' },
+      { type: 'list', items: [
+        'The setup: the pair, the direction, the entry price, the stop loss and the take profit — written before you enter, not after.',
+        'The reason: one sentence explaining why this trade made sense — a level, a session, a signal from your plan.',
+        'The result: the exit price, the profit or loss in pips, and whether you followed the plan or changed it mid-trade.',
+        'The feeling: a word or two about your state — calm, rushed, greedy, afraid. Emotions are data too, and they repeat.',
+        'The lesson: one line on what you would do the same, or differently, next time a similar setup appears.',
+        'A chart screenshot: one image of the entry and one of the exit, saved with the date, so you can see the trade again later.',
+      ] },
+      { type: 'h2', text: 'How to review your journal' },
+      { type: 'p', text: 'A journal nobody reads is just homework. Once a week, set aside twenty minutes and read the last ten trades. Count how many followed your plan and how many did not — for most beginners, the plan-breaking trades are where the losses live. Look for the one mistake that repeats most, and make fixing only that mistake your goal for the next week. One correction at a time is how a journal turns into progress; trying to fix everything at once usually fixes nothing.' },
+      { type: 'h2', text: 'Start small and stay honest' },
+      { type: 'p', text: 'A journal does not need a fancy template or an app. A notebook, a spreadsheet, or a notes file all work — the best journal is the one you actually open after every trade. Write the losses down exactly as they happened; a journal that only records wins is a diary, not a tool. Over months, the record becomes your own personal textbook, written from your own trades, and no course or signal group can teach you as much about your trading as your own honest notes. Trading carries risk, and a journal does not remove it — but it does make sure you learn something from every trade, win or lose.' },
+    ],
+  },
+  {
+    blog: 'sales',
+    slug: 'primebot-cent-account-setup-what-to-expect',
+    title: 'PrimeBot on a Cent Account: How to Set It Up and What to Expect',
+    excerpt:
+      'A cent account is where many PrimeBot users start. What a cent account is, how the bot is set up on one, and the honest limits to expect before you begin.',
+    category: 'Setup Guide',
+    date: '2026-12-02',
+    readMins: 5,
+    content: [
+      { type: 'p', text: 'Many PrimeBot users begin on a cent account, where the balance is counted in cents rather than dollars. It is a sensible place to start: the money at risk is small, the market moves are real, and the bot runs on a live account instead of a demo. But a cent account is not just a smaller standard account — its numbers work differently, and the setup needs to match that. Here is what a cent account is, how PrimeBot is set up on one, and what to expect honestly.' },
+      { type: 'h2', text: 'What a cent account actually is' },
+      { type: 'p', text: 'On a cent account, the balance is shown in cents: a deposit of $100 appears as 10,000 cents. Prices, spreads and trade sizes work the same as on a standard account, but every money value is one hundred times larger in the account currency. That means a lot size of 0.01 behaves the same in the market, while the balance figure looks much bigger. The most common beginner mistake is forgetting this conversion — settings copied from a standard-account guide will not behave the same way on a cent account, because the numbers mean something different there.' },
+      { type: 'h2', text: 'Setting PrimeBot up on a cent account' },
+      { type: 'list', items: [
+        'Check the account type first: open MT5 and confirm the account is a cent account before attaching the bot, and confirm the currency is cents.',
+        'Use the cent-account settings in the setup guide: start lot, multiplier and basket settings are scaled for cent balances — do not copy standard-account values.',
+        'Licence the correct account number: the bot is licensed to one MT5 account number, so give support the cent account number, not an old standard one.',
+        'Attach to one chart only: open a single XAUUSD chart, set the timeframe from the guide, and attach the bot there — one chart, one bot.',
+        'Watch the first day on the Experts tab: check that trades open and close as expected before leaving the bot alone overnight.',
+      ] },
+      { type: 'h2', text: 'What to expect — honestly' },
+      { type: 'p', text: 'A cent account keeps risk small, and it also keeps results small: the same percentage gain is worth far fewer dollars than on a standard account. That is the trade-off, and it is the honest point of starting there — you are paying a small amount to learn how the bot behaves on your account, not to earn a living from it. The bot follows the same logic on a cent account as anywhere else, and losses are possible on a cent account too; a small account does not make the market safe. Every video on this site is demo footage, and we never publish fake profit screenshots — treat your cent-account results as practice data, not a promise.' },
+      { type: 'p', text: 'If the bot runs smoothly for a few weeks and you understand its behaviour, you can decide whether a larger account makes sense for you — or stay on the cent account and keep learning. Either way, message support before changing account types, because the licence and the settings both need to match the new account. A careful start on a cent account is the slowest way to begin, and usually the safest.' },
+    ],
+  },
+
 ];
 export function postsFor(blog: BlogKind): BlogPost[] {
   return BLOG_POSTS.filter((p) => p.blog === blog).sort((a, b) =>
