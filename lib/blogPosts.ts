@@ -2826,6 +2826,61 @@ export const BLOG_POSTS: BlogPost[] = [
       { type: 'p', text: 'If the bot runs smoothly for a few weeks and you understand its behaviour, you can decide whether a larger account makes sense for you — or stay on the cent account and keep learning. Either way, message support before changing account types, because the licence and the settings both need to match the new account. A careful start on a cent account is the slowest way to begin, and usually the safest.' },
     ],
   },
+  {
+    blog: 'trading',
+    slug: 'fomo-trading-gold-fear-missing-out',
+    title: 'FOMO Trading: How the Fear of Missing Out Ruins Gold Trades — and How to Stop It',
+    excerpt:
+      'Gold jumps $30 in ten minutes and every screenshot says you are already too late. What FOMO looks like in gold trading, why it hits hardest on fast moves, and five rules that stop it.',
+    category: 'Trading Psychology',
+    date: '2026-12-04',
+    readMins: 6,
+    content: [
+      { type: 'p', text: 'Gold jumps $30 in ten minutes, your phone lights up with screenshots, and a voice in your head says: get in now or miss it forever. That voice has a name — FOMO, the fear of missing out — and it is one of the most expensive emotions in trading. Almost every trader has felt it, and almost every trader who obeyed it remembers the trade that followed.' },
+      { type: 'h2', text: 'What FOMO looks like in gold trading' },
+      { type: 'list', items: [
+        'Chasing a move that already happened: buying gold after a $25 rally, right where early buyers are taking profit.',
+        'Entering without a plan: no stop loss, no target, no idea where you are wrong — just a feeling that the price will keep going.',
+        'Oversizing the trade: risking 5% or 10% of the account on one entry because this one feels like a sure thing.',
+        'Revenge by another name: after missing a good move, forcing a worse one to make up for the profit you did not earn.',
+      ] },
+      { type: 'h2', text: 'Why gold is a FOMO magnet' },
+      { type: 'p', text: 'Gold moves fast, and it moves in the open. A $40 move in an hour is normal around US news, and the screenshots arrive instantly — a friend’s profit, a group’s winning trade, a chart that only goes up. What the screenshots never show is the other side: the traders who bought the same top and watched it reverse, or the stops that were hit in the whipsaw after the news. Gold’s speed makes the missed move feel enormous and the next one feel urgent, and urgency is exactly what FOMO feeds on.' },
+      { type: 'h2', text: 'Five rules that stop FOMO trades' },
+      { type: 'list', items: [
+        'The missed-move rule: if the move already happened, it is gone. A trade taken late, at a worse price, with no plan, is not the same trade — it is a new, worse one.',
+        'The 10-minute rule: when you feel the urge to enter immediately, wait ten minutes and write down the entry, the stop and the target first. If the setup still makes sense on paper, it was a plan; if it does not, it was FOMO.',
+        'The plan-first rule: never open a trade without a stop loss and a target decided in advance. A trade with no exit plan is a gamble, however strong the feeling.',
+        'The size rule: FOMO always wants a bigger size. Keep every trade at your normal risk — 1% or less of the account — and the cost of any single mistake stays small.',
+        'The journal rule: write down every FOMO trade you almost took, and what happened next. Most of the time the price reversed within an hour, and your own notes become the best cure.',
+      ] },
+      { type: 'p', text: 'FOMO never disappears completely — even experienced traders feel it when gold makes a big move. The difference is that experienced traders have a rule for it: no plan, no trade. The market will move again tomorrow, and the next day, and the day after that. There is always another setup, but there is not always another account. Missing a move costs you nothing. Chasing one can cost you the account. Trading carries risk, and no rule removes it — but a trader who waits for their own plan keeps the one advantage that matters: deciding on purpose, not on panic.' },
+    ],
+  },
+  {
+    blog: 'sales',
+    slug: 'how-much-capital-start-primebot-honest-guide',
+    title: 'How Much Money Do You Need to Start with PrimeBot? An Honest Capital Guide',
+    excerpt:
+      'The question our support team hears most: how much capital do I need? The honest answer depends on your account type and the bot tier — here is the plain guide, with real numbers.',
+    category: 'Buying Guide',
+    date: '2026-12-04',
+    readMins: 6,
+    content: [
+      { type: 'p', text: 'The most common question our support team hears is not about settings or strategies — it is about money: how much do I need to start with PrimeBot? The honest answer is that there is no single number, because the right starting capital depends on which bot you buy, which account type you use, and how much risk you are comfortable with. Here is the plain guide we give to every buyer before they pay.' },
+      { type: 'h2', text: 'The honest minimum' },
+      { type: 'p', text: 'A PrimeBot costs between $200 and $1,000 depending on the tier, and that is only the price of the software — the trading capital is separate. On a cent account, many users start trading with a deposit of $50 to $100, which appears as 5,000 to 10,000 cents. That is enough to run the bot, see how it behaves, and learn its rhythm with real money at very small risk. On a standard account, a sensible starting point is $500 or more, because the same lot sizes cost a hundred times more in dollars, and a small balance leaves no room for the drawdowns every real strategy has. Below those levels the bot can still run, but a normal losing run can end the account before the strategy has had a fair test.' },
+      { type: 'h2', text: 'Three starting points, honestly compared' },
+      { type: 'list', items: [
+        'Cent account, $50–$100: the learning start. Tiny risk, tiny results — you are paying to learn how the bot behaves, not to earn an income.',
+        'Cent account, $200–$500: the serious test. Enough balance for the bot to work through normal drawdowns while you build confidence in the settings.',
+        'Standard account, $500 and above: the real start. Results are in real dollars, but so are the losses — only move here after the bot has proven itself on a cent account.',
+      ] },
+      { type: 'h2', text: 'Capital is not the same as risk money' },
+      { type: 'p', text: 'One rule matters more than the number you deposit: never trade with money you need for rent, bills or family expenses. Trading capital must be money you can afford to lose, because losses are part of every real system — the bot will have losing days, and a drawdown on money you need is a different experience from a drawdown on money you do not. If the deposit feels like a lot to you, it is too much: start smaller, on a cent account, and only scale up when the bot’s behaviour is familiar and the results are understood.' },
+      { type: 'p', text: 'So how much do you need? Enough to test honestly — $50 to $100 on a cent account for most beginners — and never more than you can afford to lose. The bot costs from $200 to $1,000 with a lifetime licence, and the capital is whatever you choose to trade with. Start small, learn the bot on a cent account, and let your own experience decide when a larger account makes sense. If you are unsure, message our WhatsApp support with your budget and experience, and we will tell you plainly which tier and which account size fit you — even if the answer is to start with the cheapest option.' },
+    ],
+  },
 
 ];
 export function postsFor(blog: BlogKind): BlogPost[] {
