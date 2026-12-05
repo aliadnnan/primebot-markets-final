@@ -2881,6 +2881,66 @@ export const BLOG_POSTS: BlogPost[] = [
       { type: 'p', text: 'So how much do you need? Enough to test honestly — $50 to $100 on a cent account for most beginners — and never more than you can afford to lose. The bot costs from $200 to $1,000 with a lifetime licence, and the capital is whatever you choose to trade with. Start small, learn the bot on a cent account, and let your own experience decide when a larger account makes sense. If you are unsure, message our WhatsApp support with your budget and experience, and we will tell you plainly which tier and which account size fit you — even if the answer is to start with the cheapest option.' },
     ],
   },
+  {
+    blog: 'trading',
+    slug: 'price-action-trading-gold-no-indicators',
+    title: 'Price Action Trading Explained: Reading Gold Charts Without Indicators',
+    excerpt:
+      'No indicators, no coloured lines — just the price itself. What price action trading is, how traders read candles, levels and market structure, and a simple routine beginners can practise on demo.',
+    category: 'Technical Analysis',
+    date: '2026-12-05',
+    readMins: 6,
+    content: [
+      { type: 'p', text: 'Open a chart loaded with five indicators and you will often find five different answers. Price action trading takes the opposite approach: strip the chart back to the price itself — the candles, the levels, and the shape of the market — and learn to read what the market is actually doing, rather than what a formula says about what it did. It is not magic, and it is not a shortcut. It is a way of reading the market that every trader uses, whether they admit it or not, because every indicator is built from the same price you are looking at.' },
+      { type: 'h2', text: 'What price action actually means' },
+      { type: 'list', items: [
+        'The candles: each candle records what happened in its period — who won, buyers or sellers, and by how much. A long body with a small wick means conviction; a long wick means rejection.',
+        'The levels: prices where gold has turned before — old highs, old lows, round numbers. Price action traders watch how price behaves at these levels, not just where they are drawn.',
+        'The structure: a series of higher highs and higher lows is an uptrend, lower highs and lower lows a downtrend. Structure is the trend, stated in plain language.',
+        'The context: the same candle means different things in different places. A rejection wick at a tested resistance level matters; the same shape in the middle of nowhere means far less.',
+      ] },
+      { type: 'h2', text: 'Reading the story in the candles' },
+      { type: 'p', text: 'A candle tells a small story. Imagine gold falls to a level it bounced from twice last week, prints a long lower wick, and closes back above the level. The story is simple: sellers pushed the price down, buyers stepped in, and the level held again. Now imagine the opposite — price rises to a level, makes a long upper wick, and closes well below it. Buyers tried, sellers pushed back, and the level held as resistance. Neither story predicts the next candle with certainty. What they do is describe who is in control right now, which is the only information a trader can honestly use before deciding whether to act — and always with a stop loss, because every reading can be wrong.' },
+      { type: 'h2', text: 'A simple price-action routine for beginners' },
+      { type: 'list', items: [
+        'Mark the levels first: before the session starts, draw the obvious support and resistance zones from the daily and 4-hour charts, and note the round numbers nearby.',
+        'Decide the trend from structure: higher highs and higher lows, or lower highs and lower lows — trade with it, not against it, while you are learning.',
+        'Wait for price to reach a level: the best price-action trades happen at a level, not in the middle of a range where nothing is at stake.',
+        'Look for confirmation in the candles: a rejection wick, an engulfing candle, or a strong close beyond a level — then decide, before entering, where the idea is wrong, and place the stop there.',
+        'Keep a journal of what you saw: note the level, the candle, and the result. After fifty trades, your own notes will teach you more than any indicator manual.',
+      ] },
+      { type: 'p', text: 'Price action will not remove risk from trading — no method does, and gold can break a perfect-looking setup without warning. What it gives you is a cleaner chart, a clearer reason for every trade, and a skill that transfers to any market or timeframe. Practise it on a demo or cent account for a few weeks, with small sizes and a stop loss on every trade, and judge it by whether your decisions become easier to explain, not by whether one week was profitable. A trader who can explain why they entered, in one sentence, is a trader with a plan — and that is what price action is really for.' },
+    ],
+  },
+  {
+    blog: 'sales',
+    slug: 'primebot-swap-free-islamic-account-guide',
+    title: 'Can You Run PrimeBot on a Swap-Free (Islamic) Account? What to Know Before You Buy',
+    excerpt:
+      'Many traders in Pakistan and the Gulf prefer swap-free accounts. Here is what a swap-free account actually changes, whether PrimeBot works on one, and the three checks to run with your broker first.',
+    category: 'Buying Guide',
+    date: '2026-12-05',
+    readMins: 6,
+    content: [
+      { type: 'p', text: 'One of the most common questions our support team hears from buyers in Pakistan and the Gulf is simple: can I run PrimeBot on a swap-free account? The answer is yes — with a few checks first. A swap-free account, often called an Islamic account, removes the overnight swap charge from your trades. The bot itself does not care which account type it runs on. What matters is that your broker offers a genuine swap-free account for gold, and that you understand exactly what changes — and what does not.' },
+      { type: 'h2', text: 'What a swap-free account actually changes' },
+      { type: 'list', items: [
+        'No overnight swap: positions held past midnight do not pay or earn the usual swap charge, which is the whole point of the account type for traders who avoid interest-based charges.',
+        'Everything else stays the same: spreads, execution, leverage and the chart all work exactly as they do on a standard account.',
+        'Some brokers replace swaps with a flat administration fee after a set number of days, or limit how long a position can stay open — always ask for the exact terms in writing.',
+        'The account type is a broker setting, not a bot setting: you request it from your broker, and PrimeBot simply trades on whichever account you attach it to.',
+      ] },
+      { type: 'h2', text: 'Does the bot trade any differently?' },
+      { type: 'p', text: 'No. PrimeBot reads prices, opens and closes trades, and manages baskets the same way on a swap-free account as on any other MT5 account. Its strategy logic, risk settings, news filter and basket management are unchanged. The only practical difference is the cost of holding a trade overnight: on a standard account that cost is the swap, on a swap-free account it is whatever your broker charges instead — usually nothing, or a small admin fee after several days. If your strategy holds positions for days at a time, that difference is worth knowing; if your bot mostly opens and closes within the day, it barely matters at all.' },
+      { type: 'h2', text: 'Three checks before you attach PrimeBot' },
+      { type: 'list', items: [
+        'Confirm gold is covered: some brokers offer swap-free terms on currency pairs only, so ask specifically whether XAUUSD is included, and on what terms.',
+        'Ask about the fine print: is there a time limit on open positions, an admin fee after a certain number of days, or a wider spread on the swap-free account type? Get the answer from your broker, not from a forum.',
+        'Test on demo first: open a swap-free demo with the same broker, attach PrimeBot there, and check the trade history and journal for a few days. Demo shows you the real conditions before any money is at stake.',
+      ] },
+      { type: 'p', text: 'A swap-free account is a broker feature, and PrimeBot is a tool that runs on your account — the two work together without any special setup. Choose the broker and the account type that fits your needs, confirm the terms in writing, test on demo, and start small on a cent account if you are new. If you are unsure whether your broker’s swap-free terms suit your planned setup, message our WhatsApp support with the broker’s name and the account details, and we will help you check. Trading always carries risk, and no account type changes that — but trading on terms you are comfortable with is a good foundation for everything else.' },
+    ],
+  },
 
 ];
 export function postsFor(blog: BlogKind): BlogPost[] {
