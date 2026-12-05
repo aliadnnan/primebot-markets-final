@@ -1,7 +1,9 @@
 import { MetadataRoute } from 'next'
+import { BLOG_POSTS } from '@/lib/blogPosts'
 
 export async function GET() {
-  const baseUrl = process.env.NEXT_PUBLIC_APP_URL || 'http://localhost:3000'
+  const baseUrl =
+    process.env.NEXT_PUBLIC_APP_URL || 'https://primebot-markets-final.vercel.app'
 
   // Define all public routes for the sitemap
   const routes = [
@@ -42,6 +44,24 @@ export async function GET() {
       changeFrequency: 'monthly',
       priority: 0.8,
     },
+    {
+      url: `${baseUrl}/blog`,
+      lastModified: new Date().toISOString(),
+      changeFrequency: 'weekly',
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/sales-blog`,
+      lastModified: new Date().toISOString(),
+      changeFrequency: 'weekly',
+      priority: 0.7,
+    },
+    {
+      url: `${baseUrl}/video-tutorials`,
+      lastModified: new Date().toISOString(),
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
     // Legal pages
     {
       url: `${baseUrl}/legal/terms`,
@@ -71,10 +91,20 @@ export async function GET() {
     // Dashboard and Admin are private and should not be indexed
   ]
 
+  // Every published blog post (trading guides + sales blog)
+  const postRoutes = BLOG_POSTS.map((post) => ({
+    url: `${baseUrl}/${post.blog === 'sales' ? 'sales-blog' : 'blog'}/${post.slug}`,
+    lastModified: new Date(`${post.date}T00:00:00.000Z`).toISOString(),
+    changeFrequency: 'monthly',
+    priority: 0.7,
+  }))
+
+  const allRoutes = [...routes, ...postRoutes]
+
   // Generate XML sitemap
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${routes
+${allRoutes
   .map(
     (route) => `
   <url>
