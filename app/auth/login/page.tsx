@@ -127,6 +127,18 @@ export default function LoginPage() {
               Sign up here
             </Link>
           </p>
+
+          {/* Android App Download */}
+          <div className="mt-6">
+            <a
+              href="/primebot.apk"
+              download
+              className="block w-full text-center border border-amber-500/40 text-amber-400 rounded-lg py-2 hover:bg-amber-500/10 transition"
+            >
+              📱 Download the PrimeBot Android App
+            </a>
+            <p className="text-xs text-slate-500 text-center mt-2">Free • Android 7.0+</p>
+          </div>
         </div>
       </div>
     </div>
