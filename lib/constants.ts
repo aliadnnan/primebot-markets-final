@@ -133,8 +133,8 @@ export const PAYMENT_METHODS: PaymentMethod[] = [
     name: 'Payoneer',
     description: 'International payment via Payoneer',
     accountNumber: 'chadnan76@gmail.com',
-    accountType: 'Payoneer Email',
-    instructions: 'Send payment to our Payoneer account email. Use the transaction ID from your confirmation as reference.',
+    accountType: 'Payoneer Email / Customer ID',
+    instructions: 'Send payment to our Payoneer account — email chadnan76@gmail.com or Customer ID 96083650. Use the transaction ID from your confirmation as reference.',
   },
 ]
 
