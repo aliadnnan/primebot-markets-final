@@ -7,9 +7,31 @@ import { AuthProvider } from '@/lib/auth-context'
 import { GoogleAnalytics } from '@/lib/ga-init'
 
 export const metadata: Metadata = {
-  title: 'PrimeBot Markets - Smart Trading. Powered by Automation.',
-  description: 'Automated Trading Expert Advisors with Lifetime Licenses. Trade smarter with PRIME SCALPER EA, PRIME HEDGE EA, and PRIME AI ALGORITHM EA.',
-  keywords: 'trading bot, expert advisor, EA, forex trading, automated trading',
+  metadataBase: new URL('https://primebot-markets-final.vercel.app'),
+  title: 'Gold (XAUUSD) Trading Bots for MT5 | PrimeBot Markets',
+  description: 'Automated gold (XAUUSD) trading bots and MT5 Expert Advisors with lifetime licenses: PRIME SCALPER EA, PRIME HEDGE EA and PRIME AI ALGORITHM EA. Honest risk framing, cent-account friendly, step-by-step setup guides.',
+  keywords: 'gold trading bot, XAUUSD trading bot, MT5 expert advisor, gold EA, auto trading bot, forex trading bot, automated gold trading, PRIME SCALPER EA, PRIME HEDGE EA, PRIME AI ALGORITHM EA, cent account trading bot',
+  alternates: {
+    canonical: '/',
+  },
+  openGraph: {
+    type: 'website',
+    siteName: 'PrimeBot Markets',
+    title: 'Gold (XAUUSD) Trading Bots for MT5 | PrimeBot Markets',
+    description: 'Automated gold (XAUUSD) trading bots and MT5 Expert Advisors with lifetime licenses. Honest risk framing, cent-account friendly, step-by-step setup guides.',
+    url: 'https://primebot-markets-final.vercel.app/',
+    images: [{ url: '/icons/icon-512.png', width: 512, height: 512, alt: 'PrimeBot Markets' }],
+  },
+  twitter: {
+    card: 'summary',
+    title: 'Gold (XAUUSD) Trading Bots for MT5 | PrimeBot Markets',
+    description: 'Automated gold (XAUUSD) trading bots and MT5 Expert Advisors with lifetime licenses: PRIME SCALPER, PRIME HEDGE and PRIME AI ALGORITHM EA.',
+    images: ['/icons/icon-512.png'],
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
   // PWA: Next auto-links app/manifest.ts; icons declared here for browsers
   // and iOS (apple-touch-icon) that read them from the document head.
   icons: {
@@ -34,6 +56,59 @@ export default function RootLayout({
     <html lang="en">
       <head>
         <GoogleAnalytics />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              '@context': 'https://schema.org',
+              '@type': 'Organization',
+              name: 'PrimeBot Markets',
+              url: 'https://primebot-markets-final.vercel.app/',
+              logo: 'https://primebot-markets-final.vercel.app/icons/icon-512.png',
+              makesOffer: [
+                {
+                  '@type': 'Offer',
+                  itemOffered: {
+                    '@type': 'SoftwareApplication',
+                    name: 'PRIME SCALPER EA',
+                    applicationCategory: 'FinanceApplication',
+                    operatingSystem: 'MetaTrader 5',
+                    description:
+                      'Automated gold (XAUUSD) scalping Expert Advisor for MT5 with a lifetime license.',
+                  },
+                  price: '200',
+                  priceCurrency: 'USD',
+                },
+                {
+                  '@type': 'Offer',
+                  itemOffered: {
+                    '@type': 'SoftwareApplication',
+                    name: 'PRIME HEDGE EA',
+                    applicationCategory: 'FinanceApplication',
+                    operatingSystem: 'MetaTrader 5',
+                    description:
+                      'Automated gold (XAUUSD) hedging Expert Advisor for MT5 with a lifetime license.',
+                  },
+                  price: '350',
+                  priceCurrency: 'USD',
+                },
+                {
+                  '@type': 'Offer',
+                  itemOffered: {
+                    '@type': 'SoftwareApplication',
+                    name: 'PRIME AI ALGORITHM EA',
+                    applicationCategory: 'FinanceApplication',
+                    operatingSystem: 'MetaTrader 5',
+                    description:
+                      'AI-driven automated gold (XAUUSD) trading Expert Advisor for MT5 with a lifetime license.',
+                  },
+                  price: '1000',
+                  priceCurrency: 'USD',
+                },
+              ],
+            }),
+          }}
+        />
       </head>
       <body>
         <AuthProvider>
