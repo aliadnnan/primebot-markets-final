@@ -105,6 +105,14 @@ export const PAYMENT_METHODS: PaymentMethod[] = [
     instructions: 'Send payment to the Easypaisa number. Use the transaction ID from your confirmation as reference.',
   },
   {
+    id: 'raast',
+    name: 'Raast (UBL)',
+    description: 'Raast transfer to our UBL account',
+    accountNumber: '03004587593',
+    accountType: 'Raast ID',
+    instructions: 'Send payment to the Raast ID (UBL). Use the transaction ID from your confirmation as reference.',
+  },
+  {
     id: 'binance',
     name: 'Binance Pay',
     description: 'Crypto payment via Binance',
@@ -119,6 +127,14 @@ export const PAYMENT_METHODS: PaymentMethod[] = [
     accountNumber: '436007452',
     accountType: 'Bybit UID',
     instructions: 'Send payment to Bybit UID. Use the transaction hash from your confirmation as reference.',
+  },
+  {
+    id: 'payoneer',
+    name: 'Payoneer',
+    description: 'International payment via Payoneer',
+    accountNumber: 'chadnan76@gmail.com',
+    accountType: 'Payoneer Email',
+    instructions: 'Send payment to our Payoneer account email. Use the transaction ID from your confirmation as reference.',
   },
 ]
 
