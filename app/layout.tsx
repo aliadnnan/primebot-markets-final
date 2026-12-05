@@ -56,6 +56,7 @@ export default function RootLayout({
     <html lang="en">
       <head>
         <GoogleAnalytics />
+        <meta name="google-site-verification" content="cPdr5VwI40GRyB-9L66rLM6D4vWq_Dd-xV17pBR6BwQ" />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
