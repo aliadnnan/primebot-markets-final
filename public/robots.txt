@@ -11,8 +11,7 @@ Disallow: /dashboard
 Disallow: /auth/
 
 # Specify sitemap location
-Sitemap: https://primebot-markets.com/sitemap.xml
-Sitemap: https://primebot-markets.com/sitemap-index.xml
+Sitemap: https://primebot-markets-final.vercel.app/sitemap.xml
 
 # Crawl delay to avoid server overload (in seconds)
 Crawl-delay: 2
