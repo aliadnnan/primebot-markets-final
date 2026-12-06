@@ -32,6 +32,12 @@ export const metadata: Metadata = {
     index: true,
     follow: true,
   },
+  verification: {
+    google: [
+      'cPdr5VwI40GRyB-9L66rLM6D4vWq_Dd-xV17pBR6BwQ',
+      'aYd30TYqoma0Lm341T1-ihTrIts5eqJ4lKyCppShmF0',
+    ],
+  },
   // PWA: Next auto-links app/manifest.ts; icons declared here for browsers
   // and iOS (apple-touch-icon) that read them from the document head.
   icons: {
