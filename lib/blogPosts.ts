@@ -2942,6 +2942,72 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
   },
 
+  {
+    blog: 'trading',
+    slug: 'why-gold-is-called-safe-haven',
+    title: 'Why Gold Is Called a Safe Haven: What It Really Means for Traders',
+    excerpt:
+      'Gold is the classic safe haven — but what does that actually mean? Why money flows into gold in a crisis, when the label fails, and how traders use the idea without over-trusting it.',
+    category: 'Gold Trading',
+    date: '2026-12-06',
+    readMins: 6,
+    content: [
+      { type: 'p', text: 'Whenever markets panic, the same headline appears: investors are fleeing to the safe haven of gold. The phrase is so familiar that most traders never stop to ask what it actually means — or whether it is always true. A safe haven is simply an asset people buy when they are afraid of losing money elsewhere. Gold has held that role for centuries, but the reasons are practical, not magical, and understanding them matters, because the safe-haven label works most of the time and fails at exactly the moments traders remember most.' },
+      { type: 'h2', text: 'Why gold earned the safe-haven label' },
+      { type: 'list', items: [
+        'Nobody owes you anything: gold is not a company share or a government promise. It carries no counterparty risk — its value does not depend on any one bank, business or country staying solvent.',
+        'Scarcity that cannot be printed: central banks can create new currency, and companies can issue new shares, but the supply of gold grows only a few percent a year, however panicked the world gets.',
+        'It is accepted everywhere: gold is recognised and traded in every major market, so a holder can sell it in almost any currency, at almost any hour.',
+        'A long memory: gold has survived wars, currency collapses and banking crises. That history is itself part of the appeal — people buy what their grandparents trusted.',
+      ] },
+      { type: 'h2', text: 'When the safe haven does not behave' },
+      { type: 'p', text: 'The label has limits, and every trader should know them. In a sudden liquidity panic — when everything is being sold at once — gold often falls too, because traders sell their most liquid asset to raise cash or meet margin calls. That is what happened in the sharpest days of the 2008 crisis and again in March 2020: gold dropped first, then recovered as the panic eased. Gold also struggles when real interest rates rise sharply, because a metal that pays no yield competes badly with bonds that do. And in slow, grinding bear markets for risk assets, gold can drift sideways for years, offering safety but no return. A safe haven is a place to preserve value, not a guarantee of profit.' },
+      { type: 'h2', text: 'How traders use the idea in practice' },
+      { type: 'list', items: [
+        'Watch the fear, not the label: gold usually rises when uncertainty spikes — wars, banking stress, sudden policy shocks — so those are the moments traders watch gold most closely.',
+        'Check the dollar: gold is priced in US dollars, so a strong dollar can push gold down even on a fearful day. The safe-haven bid and the dollar move can cancel each other out.',
+        'Do not buy the headline: by the time “safe haven” is in every headline, much of the move may already be priced in. Chasing it late is how traders buy the top of a spike.',
+        'Use it as context, not a signal: safe-haven demand explains why gold moved — it does not tell you where to enter, where to place a stop loss, or how much to risk.',
+      ] },
+      { type: 'p', text: 'Gold deserves its safe-haven reputation, but a reputation is not a trading plan. The traders who use the idea well treat it as one piece of context among many: useful for understanding why gold moves in a crisis, useless on its own for timing an entry. Learn the reasons behind the label, respect the moments when it fails, and never let a comforting phrase replace a stop loss, a position size, or a plan. Gold protects wealth over decades; on any single trading day, it is still a market — and markets can always surprise you.' },
+    ],
+  },
+
+  {
+    blog: 'sales',
+    slug: 'primebot-demo-vs-live-account-what-changes',
+    title: 'PrimeBot on Demo vs Live: What Changes When Real Money Is at Stake',
+    excerpt:
+      'Demo trading is the right first step — but it is not the same as live trading. What actually changes when you move PrimeBot from a demo account to a live one, and how to make the switch safely.',
+    category: 'Buying Guide',
+    date: '2026-12-06',
+    readMins: 6,
+    content: [
+      { type: 'p', text: 'Every sensible PrimeBot buyer starts on a demo account: attach the bot, watch it trade, and learn the settings without risking a cent. Sooner or later, though, comes the real question — what changes when you move to a live account? The bot itself does not change. Your settings do not change. But almost everything around the trade does, and traders who understand those differences in advance make a far calmer switch than traders who discover them with real money on the line.' },
+      { type: 'h2', text: 'What stays exactly the same' },
+      { type: 'list', items: [
+        'The strategy: PrimeBot reads the same prices and follows the same rules on demo and live. A trade it would open on demo, it opens on live, under the same conditions.',
+        'Your settings: start lot, multiplier, basket target and risk limits carry over unchanged — the same settings file works on both account types.',
+        'The interface: MT5 looks identical, the charts are the same, and the Experts and Journal tabs report the same information.',
+      ] },
+      { type: 'h2', text: 'What actually changes on live' },
+      { type: 'list', items: [
+        'Execution is real: on demo, every order fills instantly at the shown price. On live, slippage happens — your order can fill a few points away from the requested price, especially around news.',
+        'Spreads are real: demo spreads are often fixed and generous. Live spreads widen at rollover, during news, and in quiet hours, and those extra points are a real cost on every trade.',
+        'The psychology is real: watching a demo basket in drawdown is a lesson; watching the same drawdown in real money is an emotion. Most traders overreact the first time — and that reaction, not the bot, is what causes the damage.',
+        'The broker matters more: demo accounts hide broker differences. On live, execution speed, requotes and swap charges are suddenly visible, and a bad broker costs real money.',
+      ] },
+      { type: 'h2', text: 'How to make the switch safely' },
+      { type: 'list', items: [
+        'Stay on demo for at least two full weeks: long enough to see the bot through a news event and a quiet day, and to learn what its normal behaviour looks like.',
+        'Start live on a cent account: a cent account lets you trade real money with a small balance, so the psychology is real but the stakes are low.',
+        'Use the same settings first: do not change lots or multipliers for the live switch. Change one thing at a time, so you always know what caused any difference.',
+        'Compare the first week: check live fills against demo behaviour — spreads, slippage and execution — and only scale up once the live numbers look familiar.',
+      ] },
+      { type: 'p', text: 'Demo is where you learn how PrimeBot behaves; live is where you learn how you behave. Both lessons matter, and neither replaces the other. Take the switch slowly — a cent account, the same settings, a week of careful comparison — and remember what never changes: trading carries risk, no bot guarantees profit, and a calm trader with small size survives far longer than a rushed trader with big size. If you are unsure about your broker, your account type, or your settings before going live, message PrimeBot support on WhatsApp and we will help you check before real money is involved.' },
+    ],
+  },
+
 ];
 export function postsFor(blog: BlogKind): BlogPost[] {
   return BLOG_POSTS.filter((p) => p.blog === blog).sort((a, b) =>
