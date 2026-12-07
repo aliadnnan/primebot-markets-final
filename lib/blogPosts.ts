@@ -3008,6 +3008,61 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
   },
 
+
+
+  {
+    blog: 'trading',
+    slug: 'stop-hunts-explained-gold-spikes-past-stop-loss',
+    title: 'Stop Hunts Explained: Why Gold Spikes Past Your Stop Loss — and What Traders Do About It',
+    excerpt:
+      'You place a stop loss, the price spikes through it, then turns around. Was the market hunting your stop? What a stop hunt really is, why it happens around round numbers, and how traders reduce the damage.',
+    category: 'Gold Trading',
+    date: '2026-12-07',
+    readMins: 4,
+    content: [
+      { type: 'p', text: 'Every gold trader has lived through this moment. You place a stop loss below a recent low, the price dips just far enough to trigger it, and then it turns around and rallies without you. It feels personal, as if the market saw your exact order and went after it. The truth is less dramatic but still worth understanding: in a market as liquid as gold, stop losses tend to cluster in the same obvious places, and large traders know where those clusters sit.' },
+      { type: 'h2', text: 'What a stop hunt actually is' },
+      { type: 'p', text: 'A stop hunt is a short, sharp move that pushes price through a level where many stop losses are resting, triggers those orders, and then reverses. The orders below a low or above a high act as liquidity: when they are triggered, they become market orders that add fuel to the move. A large player who wants to buy a big position may first push price down to collect that liquidity, then buy at a better price as the sellers are flushed out. The move is usually fast, and the reversal often follows within minutes.' },
+      { type: 'h2', text: 'Why stop losses cluster in the same places' },
+      { type: 'list', items: [
+        'Round numbers: traders love placing stops just below 2600, 2650 or 2700, so those levels collect the most orders.',
+        'Recent highs and lows: a stop just beyond the last swing low is the textbook placement, which means everyone does it.',
+        'Obvious support and resistance: the clearer the level on the chart, the more stops sit behind it.',
+        'Tight stops: a stop placed one or two dollars from entry is easy to reach, even on a normal wiggle.',
+      ] },
+      { type: 'h2', text: 'How to tell a stop hunt from a real breakout' },
+      { type: 'p', text: 'No one can know for certain in the moment, but there are clues. A stop hunt is usually fast and thin: price slices through the level on a single sharp candle, volume spikes briefly, and then price comes straight back. A genuine breakout tends to be slower and steadier, with price closing beyond the level and holding there on the next few candles. Time of day matters too. Moves in the quiet Asian hours, when liquidity is thin, reverse far more often than moves in the busy London and New York hours. Gold also swings ten dollars in minutes on an ordinary day, and twenty or more around US data such as CPI or the jobs report, so a tight stop is always in danger even without any deliberate hunting.' },
+      { type: 'p', text: 'You cannot stop the hunt, but you can stop standing exactly where it happens. Do not place stops exactly at the obvious level: give the stop room beyond the round number or the swing low, where fewer stops are resting. Use a wider stop with a smaller position size, so risking 1% with a wide stop is safer than risking 1% with a tight stop that gets hunted. Avoid trading into major news releases, and wait fifteen to thirty minutes after the number before trading the settled direction. And when a stop does get hunted, do not react by removing the stop or jumping straight back in to win the money back. A stop loss that gets hunted is not proof that stop losses do not work. It is proof that placement matters, so judge the strategy over fifty trades, not one unlucky spike.' },
+    ],
+  },
+
+  {
+    blog: 'sales',
+    slug: 'primebot-prop-firm-challenge-funded-account-guide',
+    title: 'Can You Use PrimeBot on a Prop Firm Challenge? What Funded Traders Need to Know',
+    excerpt:
+      'Funded accounts sound attractive, but most prop firms have strict rules about automated trading, drawdown and consistency. What to check before you attach PrimeBot to a challenge account.',
+    category: 'Buying Guide',
+    date: '2026-12-07',
+    readMins: 4,
+    content: [
+      { type: 'p', text: 'Prop firms offer traders a tempting deal: pass a challenge on a demo account, and you get to trade a large funded account and keep a share of the profits. Many PrimeBot buyers ask whether they can use the bot to pass the challenge for them. The honest answer is that it depends entirely on the firm. Some firms allow expert advisors, some ban them outright, and most sit somewhere in between, with rules that can quietly disqualify a bot strategy even when automation itself is allowed.' },
+      { type: 'h2', text: 'How a prop firm challenge actually works' },
+      { type: 'p', text: 'A typical challenge has two phases. In phase one you must reach a profit target, often 8 to 10 percent, without breaking the drawdown limits. Phase two repeats the test with a smaller target. The limits are strict: a daily drawdown limit, often 5 percent, and a maximum drawdown limit, often 8 to 10 percent, measured from the starting balance or the highest balance reached. Break either limit once and the challenge is over, even if the account recovers later. Most firms also require a minimum number of trading days, so you cannot pass in a single lucky session.' },
+      { type: 'h2', text: 'The rules that decide whether a bot can pass' },
+      { type: 'list', items: [
+        'Is automated trading allowed? Some firms ban expert advisors completely. Others allow them but ban certain strategies such as high-frequency trading, arbitrage and grid or martingale systems.',
+        'What is the daily drawdown limit? A recovery strategy that opens extra trades during a drawdown can breach a 5 percent daily limit very quickly.',
+        'Is there a consistency rule? Some firms require that no single day earns more than a fixed share of the total profit, which punishes strategies that make most of their gains in one big session.',
+        'Are there news trading restrictions? Many firms forbid trading around major news releases, or void profits made within minutes of a release.',
+        'Is the firm real? The industry has seen firms disappear overnight. Check reviews, payout records and regulation before paying any challenge fee.',
+      ] },
+      { type: 'h2', text: 'Where PrimeBot fits — and where it does not' },
+      { type: 'p', text: 'PrimeBot is an automated gold trading system that manages baskets of trades and uses recovery settings to work through drawdowns. That style can conflict with a challenge in two ways. First, the daily drawdown limit leaves little room for a basket to float in the red, so a normal recovery sequence can breach the limit before it closes. Second, the consistency rule can penalise a week where most of the profit arrives in one or two sessions. That does not mean the bot can never pass a challenge, but it does mean the default settings, which are built for a personal account with no daily limit, are not the right starting point for a funded account.' },
+      { type: 'p', text: 'Read the full rulebook before you pay, not just the marketing page, and search it for the words expert advisor, automated, grid, martingale and drawdown. Ask the firm in writing whether your exact strategy is allowed, and keep the reply. Then run the challenge settings on a demo account first, with the same lot size and risk limits, and watch the daily drawdown for two weeks. Use conservative settings: smaller start lot, lower multiplier, tighter basket target, and a daily loss limit if your settings allow one. Treat the challenge fee as money you may lose, and treat the funded account as a second, separate project from your personal account, where the firm limits come first. If you are unsure whether a particular firm allows PrimeBot, message PrimeBot support on WhatsApp with the firm name and a link to its rules, and we will help you read them before you pay anything. No bot guarantees a pass, and no firm guarantees a payout.' },
+    ],
+  },
+
 ];
 export function postsFor(blog: BlogKind): BlogPost[] {
   return BLOG_POSTS.filter((p) => p.blog === blog).sort((a, b) =>
