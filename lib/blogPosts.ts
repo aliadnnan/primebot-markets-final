@@ -3063,6 +3063,58 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
   },
 
+  {
+    blog: 'trading',
+    slug: 'chart-patterns-explained-double-top-head-shoulders-triangle',
+    title: 'Chart Patterns Explained: Double Tops, Head and Shoulders and Triangles for Gold Traders',
+    excerpt:
+      'Charts repeat the same shapes again and again. What a double top, a head and shoulders and a triangle actually mean on a gold chart, and how traders use them without guessing.',
+    category: 'Technical Analysis',
+    date: '2026-12-08',
+    readMins: 5,
+    content: [
+      { type: 'p', text: 'Open any gold chart and you will see the same shapes repeating: price rises to a level twice and turns, it makes a peak with two smaller peaks beside it, or it squeezes into a narrowing triangle before a sharp move. These shapes are called chart patterns, and they exist because traders behave in similar ways at similar prices. A pattern does not predict the future, but it does describe what the buyers and sellers are doing right now, and that information is useful if you read it calmly instead of treating it as a signal to jump in.' },
+      { type: 'h2', text: 'What a chart pattern actually is' },
+      { type: 'p', text: 'A chart pattern is a recognisable shape formed by price over many candles. It reflects a story: buyers pushed price up, sellers defended a level, buyers tried again and failed, or nobody was willing to trade far from the current price so the range narrowed. Traders watch patterns because the story often ends the same way. When buyers fail twice at the same level, for example, some of them give up and sell, which can turn the market down. None of this is certain. A pattern is a probability, not a promise, and the traders who use patterns well treat them as one piece of evidence among several, never as a reason to risk more than usual.' },
+      { type: 'h2', text: 'Three patterns every gold trader should recognise' },
+      { type: 'list', items: [
+        'Double top: price rises to a level, falls back, rises to the same level again and falls again. Two failed attempts at the same high suggest the buyers are exhausted, and a move below the low between the two peaks is often where traders start watching for a reversal.',
+        'Head and shoulders: a peak, then a higher peak, then a lower peak, roughly like a head between two shoulders. It forms after an uptrend and is one of the classic signs that the trend may be turning down. The line joining the two lows between the peaks is called the neckline.',
+        'Triangle: price makes lower highs and higher lows, squeezing into a narrowing range. Buyers and sellers are both waiting, and when price finally breaks out of the triangle, the move is often sharp, because traders on the wrong side rush to exit at the same time.',
+      ] },
+      { type: 'h2', text: 'How traders use patterns without guessing' },
+      { type: 'p', text: 'The most common mistake is entering the moment a pattern starts to look familiar, before it is complete. A double top is not a double top until the second peak has actually turned down, and a triangle is not a breakout until price closes outside it. Patient traders wait for confirmation: a candle that closes beyond the neckline or the triangle edge, ideally with stronger volume, and ideally in the direction of the larger trend. They also place their stop loss with the pattern in mind. Above the second peak for a short trade from a double top, for example, is a logical place, because if price makes a new high there, the pattern has failed and the idea is wrong. That is the real value of a pattern: it tells you clearly where you are wrong, so a losing trade stays small.' },
+      { type: 'p', text: 'Patterns work best on higher timeframes, where each candle carries more information and the shapes are less noisy. A double top on a 4-hour or daily chart means far more than one on a 1-minute chart, where gold can draw and erase a shape in seconds. Use patterns to understand the market and to plan entries with a clear invalidation point, combine them with the trend and with sensible position sizing, and judge them over dozens of trades. A pattern that helps you lose small when you are wrong is worth more than a pattern that sometimes helps you win big.' },
+    ],
+  },
+
+  {
+    blog: 'sales',
+    slug: 'primebot-profit-withdrawal-routine-how-traders-take-money-out',
+    title: 'Taking Money Out: A Practical Profit Withdrawal Routine for PrimeBot Traders',
+    excerpt:
+      'The bot can grow a balance, but the money only becomes yours when you withdraw it. A simple, realistic routine for taking profits out of a PrimeBot account without hurting the trading.',
+    category: 'Buying Guide',
+    date: '2026-12-08',
+    readMins: 4,
+    content: [
+      { type: 'p', text: 'A trading bot can grow an account balance on screen, but that balance only becomes real money when you withdraw it to your bank or wallet. Many new PrimeBot owners never think about this step until months later, when the balance is large, the open trades are large too, and they are unsure whether taking money out will disturb the trading. A simple withdrawal routine, decided before you go live, removes that uncertainty completely. It also protects you from the most common beginner mistake: letting a balance grow for a year and never enjoying any of it.' },
+      { type: 'h2', text: 'Why a routine matters more than a target' },
+      { type: 'p', text: 'Traders who withdraw on a schedule treat the bot like a business that pays them, instead of a number on a screen that only goes up and down. A routine also forces an honest monthly review: is the account actually growing after withdrawals, or is it only growing because nothing has ever been taken out? The answer matters, because a strategy that looks profitable on a balance that is never touched can hide the fact that the open drawdown is growing just as fast. Withdrawing regularly keeps the numbers honest and keeps the risk in proportion to money you can afford to lose.' },
+      { type: 'h2', text: 'A simple routine many traders follow' },
+      { type: 'list', items: [
+        'Keep a trading buffer: never withdraw the account down to the minimum. Leave enough balance for the bot to open its normal baskets and ride through a drawdown, and withdraw only from the profit above that buffer.',
+        'Withdraw on a schedule, not on emotion: once a month is enough for most accounts. A fixed date stops you from withdrawing after a lucky week or refusing to withdraw after a bad one.',
+        'Take a portion, not everything: many traders withdraw half of the monthly profit and leave the rest to compound. The account still grows, and you still get paid.',
+        'Check your broker withdrawal method before going live: confirm how long a withdrawal takes, what it costs, and whether your bank or wallet is verified, so there is no surprise when you need the money.',
+        'Keep records: save every broker statement and every withdrawal receipt. If you ever need to explain your trading income, clean records save hours.',
+      ] },
+      { type: 'h2', text: 'What a withdrawal does to the trading' },
+      { type: 'p', text: 'Withdrawing reduces the balance, and PrimeBot sizes its trades from the account balance, so a large withdrawal can change how the bot behaves. A smaller balance means smaller position sizes on the next baskets, and a basket that was comfortable at a higher balance may need more room at a lower one. That is normal, but it is why the buffer matters: take out the profit, not the working capital. After any large withdrawal, review the settings with the new balance in mind, and if you are unsure whether the balance still fits the settings you are running, message PrimeBot support on WhatsApp before the next trading session. Avoid withdrawing in the middle of a large open basket if you can wait a day or two, and never withdraw money you will need next week for bills. Trading capital should always be money you can afford to leave in the account.' },
+      { type: 'p', text: 'No bot guarantees a profit, and no withdrawal routine can create one. What a routine does is make sure that when the trading does go well, the result reaches your pocket instead of sitting on a screen. Decide your buffer, pick your monthly date, test the broker withdrawal once with a small amount before you need it, and let the habit do the rest. The best time to set up a withdrawal routine is before the first profitable month, not after it.' },
+    ],
+  },
+
 ];
 export function postsFor(blog: BlogKind): BlogPost[] {
   return BLOG_POSTS.filter((p) => p.blog === blog).sort((a, b) =>
