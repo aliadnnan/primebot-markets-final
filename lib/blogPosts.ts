@@ -3115,6 +3115,63 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
   },
 
+  {
+    blog: 'trading',
+    slug: 'gold-chart-timeframes-explained-which-timeframe-to-trade',
+    title: 'Gold Chart Timeframes Explained: Which Timeframe Should You Trade?',
+    excerpt:
+      'The same gold chart looks wild on a 5-minute timeframe and calm on a daily one. What a timeframe actually is, how each one changes what you see, and how to pick the one that fits your time and temperament.',
+    category: 'Technical Analysis',
+    date: '2026-12-09',
+    readMins: 4,
+    content: [
+      { type: 'p', text: 'Open the same gold chart on a 5-minute timeframe and on a daily timeframe and you will see two different markets. On the 5-minute chart, gold looks wild — sharp spikes, sudden reversals, candles that jump ten dollars in a minute. On the daily chart, the same week looks calm, a slow drift with a clear direction. Neither chart is wrong. A timeframe is simply the length of time each candle represents, and choosing one is one of the first real decisions a gold trader makes, because it decides how much noise you see, how long you hold a trade, and how much patience the market demands from you.' },
+      { type: 'h2', text: 'What a timeframe actually is' },
+      { type: 'list', items: [
+        '1-minute and 5-minute charts: each candle covers a few minutes. Traders who scalp use these, watching dozens of candles a day, but every small wiggle looks like a big move.',
+        '15-minute and 1-hour charts: the middle ground. Day traders live here, holding trades for a few hours and checking the chart a few times a session.',
+        '4-hour and daily charts: each candle covers hours or a whole day. Swing traders use these, holding trades for days, and the candles filter out most of the intraday noise.',
+        'Weekly and monthly charts: the big picture. Few traders enter from these, but they show the trend that every shorter timeframe is moving inside.',
+      ] },
+      { type: 'h2', text: 'The same chart, a different story' },
+      { type: 'p', text: 'The reason timeframes matter is that gold behaves differently at each scale. On a 1-minute chart, a ten-dollar move can look like a crash, and traders panic out of positions that a daily trader would not even notice. On a daily chart, that same ten dollars is a small candle in a much larger trend. This is why beginners who trade the 1-minute chart often feel the market is against them: they are watching the noisiest version of gold, where random moves are large compared with the distance to their stop loss. A trade that looks perfect on a 5-minute chart can be fighting a strong daily downtrend, and a trade that looks terrible on the 1-minute chart can be a normal pullback inside a healthy daily uptrend. The timeframe does not change the market. It changes what you can see.' },
+      { type: 'h2', text: 'How traders choose a timeframe' },
+      { type: 'list', items: [
+        'Match it to your time: if you can only check charts twice a day, do not trade the 5-minute chart. A 4-hour or daily approach fits a busy schedule far better.',
+        'Match it to your temperament: fast charts demand fast decisions and reward calm under pressure. Slow charts demand patience and punish traders who keep checking every hour.',
+        'Match it to your stop loss: on short timeframes, stops are tight, so a normal gold wiggle can take you out. On longer timeframes, stops are wider, so each trade needs a smaller position size.',
+        'Start higher than you think: most experienced traders suggest beginners begin on the 1-hour or 4-hour chart, where the moves are cleaner and the decisions are slower.',
+      ] },
+      { type: 'p', text: 'Whatever timeframe you choose, add one habit: check the timeframe above yours before every trade. A 1-hour trader should glance at the 4-hour chart, and a 4-hour trader should glance at the daily chart, because the larger timeframe shows the direction your trade is swimming in. Trading with the higher timeframe trend does not guarantee a win, but trading against it means fighting the strongest current in the market. Pick a timeframe that fits your life, learn to read it well, and resist the urge to keep dropping to shorter charts every time a trade goes against you. In gold trading, the right timeframe is the one that lets you think clearly — and the clearest thinking usually happens on the slowest chart you can tolerate.' },
+    ],
+  },
+  {
+    blog: 'sales',
+    slug: 'primebot-vs-other-gold-eas-what-to-compare-before-buying',
+    title: 'PrimeBot vs Other Gold EAs: What to Compare Before You Buy',
+    excerpt:
+      'Two gold trading bots can look identical on a sales page and behave very differently on a live account. The honest checklist our buyers use to judge any expert advisor — including ours — before spending a dollar.',
+    category: 'Buying Guide',
+    date: '2026-12-09',
+    readMins: 4,
+    content: [
+      { type: 'p', text: 'PrimeBot is not the only automated gold trading system you can buy, and any honest seller will tell you that. Before you spend hundreds of dollars on any expert advisor, it is worth knowing what to compare, because two bots can look identical on a sales page and behave very differently on a live account. This guide does not rank bots or name competitors. It gives you the checklist our own buyers use when they are deciding, so you can judge any gold EA — including ours — on the same fair terms.' },
+      { type: 'h2', text: 'Start with the track record — and how it is shown' },
+      { type: 'p', text: 'A track record is the first thing to ask for, and the first thing to read carefully. A screenshot of a profitable week proves nothing, because any strategy can have a good week. Ask how long the record covers, whether it includes losing months, and whether the results come from a live account or a backtest. A backtest is a simulation on old price data, and it can be made to look perfect by tuning the settings to the past. A live account, verified by an independent tracking service, is harder to fake and far more meaningful. Be suspicious of any seller who shows only screenshots, only one good month, or results that never show a losing day. Real trading always has losing days.' },
+      { type: 'h2', text: 'Five things to compare before you buy' },
+      { type: 'list', items: [
+        'Licence terms: is the licence lifetime or a monthly subscription, and does it lock to one account number or cover several? Check what happens if you change broker or computer.',
+        'Settings transparency: can you see and adjust the start lot, multiplier, basket target and risk limits, or is everything hidden inside a black box? A bot you cannot understand is a bot you cannot control.',
+        'Update policy: are new versions included, and for how long? A bot that is never updated will slowly drift away from the market it was built for.',
+        'Support: can you reach a real person on WhatsApp or email, and do they answer before you buy as well as after? The quality of pre-sales answers is the best preview of post-sales support.',
+        'Refund policy: is there a clear refund policy, and what are its conditions? A seller who hides the refund terms is telling you something.',
+      ] },
+      { type: 'h2', text: 'The questions that reveal the most' },
+      { type: 'p', text: 'Ask the seller how the bot handles a losing run. Does it open recovery trades, pause, or keep trading the same way? Ask what the worst drawdown on the live record was, and how long it took to recover. Ask which brokers and account types it has actually been tested on, and whether it works on a cent account for small balances. A seller who answers these plainly, including the uncomfortable parts, is usually a seller who has actually traded the product. A seller who answers only with profit screenshots and promises is selling you a dream, not a tool. Remember that no bot can guarantee a profit, and any seller who guarantees one is breaking the most basic rule of honest trading.' },
+      { type: 'p', text: 'Compare patiently, and compare like for like: the same account size, the same time period, the same risk settings. If you do that, the right choice usually becomes obvious, and it may not be the cheapest option or the one with the brightest sales page. It will be the one with a verifiable record, clear licence terms, honest answers and support you can actually reach. If you would like us to walk through the same checklist for PrimeBot, message PrimeBot support on WhatsApp and we will answer every question on it, including the uncomfortable ones.' },
+    ],
+  },
+
 ];
 export function postsFor(blog: BlogKind): BlogPost[] {
   return BLOG_POSTS.filter((p) => p.blog === blog).sort((a, b) =>
