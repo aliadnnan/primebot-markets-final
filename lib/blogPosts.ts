@@ -3171,6 +3171,67 @@ export const BLOG_POSTS: BlogPost[] = [
       { type: 'p', text: 'Compare patiently, and compare like for like: the same account size, the same time period, the same risk settings. If you do that, the right choice usually becomes obvious, and it may not be the cheapest option or the one with the brightest sales page. It will be the one with a verifiable record, clear licence terms, honest answers and support you can actually reach. If you would like us to walk through the same checklist for PrimeBot, message PrimeBot support on WhatsApp and we will answer every question on it, including the uncomfortable ones.' },
     ],
   },
+  {
+    blog: 'trading',
+    slug: 'stochastic-oscillator-explained-gold-traders',
+    title: 'Stochastic Oscillator Explained: How Traders Read Overbought and Oversold on Gold',
+    excerpt:
+      'Two lines on a 0–100 scale that show when a move is stretched — how the stochastic oscillator works, the signals gold traders actually use, and the mistakes that make it useless.',
+    category: 'Indicators',
+    date: '2026-12-10',
+    readMins: 6,
+    content: [
+      { type: 'p', text: 'Open any indicator list in MetaTrader 5 and you will find the Stochastic Oscillator sitting near the top. Traders use it to answer a simple question: has this move gone too far, too fast? On gold, where a $30 move can happen in an hour, that question matters — and the stochastic gives a structured way to ask it, as long as you understand what it is actually measuring.' },
+      { type: 'h2', text: 'What the stochastic actually measures' },
+      { type: 'list', items: [
+        'The %K line compares the current closing price with the highest and lowest prices of the last 14 periods, and turns that into a number from 0 to 100.',
+        'A reading near 100 means the price is closing near the top of its recent range — buyers have pushed hard. A reading near 0 means it is closing near the bottom.',
+        'The %D line is a 3-period moving average of %K. It smooths the fast line so the indicator is readable instead of jumpy.',
+        'Above 80 is called overbought; below 20 is called oversold. Those are labels for a stretched move, not automatic orders to trade against it.',
+      ] },
+      { type: 'h2', text: 'How traders read it on gold' },
+      { type: 'p', text: 'The most common reading is the crossover: when the fast %K line crosses above the slower %D line while both are below 20, some traders treat it as a possible upward turn; when %K crosses below %D above 80, they watch for a downward turn. The second reading is divergence: if gold makes a new low but the stochastic makes a higher low, momentum is weakening even though the price has not turned yet. That disagreement often appears before a reversal — but it is a warning, not a promise. The third reading is context: in a strong uptrend, the stochastic can sit above 80 for days while gold keeps climbing. Selling into overbought in a trend is one of the most expensive beginner mistakes, and it happens because a number on a scale feels like a fact. It is not. It is a measure of how stretched the last 14 periods were, and trends stretch further than they seem reasonable.' },
+      { type: 'h2', text: 'The mistakes that make it useless' },
+      { type: 'list', items: [
+        'Trading every crossover: on the 5-minute chart the stochastic crosses constantly. Most of those crosses are noise, and trading them all means paying spread after spread for nothing.',
+        'Using it alone: an overbought reading is only meaningful at a real level — a resistance zone, a round number, or a previous high. Without a level, it is just a number.',
+        'Ignoring the timeframe: a stochastic signal on the daily chart carries far more weight than the same signal on the 1-minute chart. Check the higher timeframe before acting on the lower one.',
+        'Forgetting the stop loss: oscillators do not predict. A trade taken on a stochastic signal still needs a stop, a position size, and a plan for being wrong.',
+      ] },
+      { type: 'p', text: 'Used well, the stochastic is a timing aid: it tells you when a move is stretched, so you can wait for a better entry or be careful about chasing. Used badly, it becomes a machine for generating trades in the middle of nowhere. Pair it with a level, a trend and a stop loss, test it on demo or a cent account for a few weeks, and judge it by whether it improves your decisions — not by whether it flashes often. In trading, the indicator that fires least is often the one worth keeping.' },
+    ],
+  },
+  {
+    blog: 'sales',
+    slug: 'track-your-primebot-order-delivery-status',
+    title: 'How to Track Your PrimeBot Order: Payment, Delivery Status and Download',
+    excerpt:
+      'Paid for your bot and wondering where it is? Where to find your order, how delivery status works, and what to do if your download or email has not arrived yet.',
+    category: 'Buying Guide',
+    date: '2026-12-10',
+    readMins: 5,
+    content: [
+      { type: 'p', text: 'You have paid, shared your payment slip, and now you are waiting. Where is your bot? This guide explains exactly where to look after checkout, how delivery status works, and what to do if something has not arrived — so you are never left guessing.' },
+      { type: 'h2', text: 'What happens right after you pay' },
+      { type: 'list', items: [
+        'Your order is created as soon as checkout completes, with the bot, the price, and the MT5 account number you entered.',
+        'Share your payment slip together with your email, phone and WhatsApp number so the order can be verified.',
+        'Our system reads the name, transaction ID and amount on the slip and cross-checks them. A full match is approved automatically.',
+        'If anything is unreadable or does not match, you will simply be asked to upload a clearer slip — your payment is never lost in the process.',
+      ] },
+      { type: 'h2', text: 'Where to find your delivery' },
+      { type: 'p', text: 'Once your order is approved, the Download button unlocks on your order page, and a copy of your licensed EA is also emailed to the address you gave at checkout. The file is licensed to the MT5 account number you provided, so check that number carefully — if the account number on the order is wrong, the bot will not trade on your account, and you will need support to re-issue the licence for the correct number.' },
+      { type: 'h2', text: 'If your download or email has not arrived' },
+      { type: 'list', items: [
+        'Check the email first: look in spam and promotions folders, and confirm you typed the right email address at checkout.',
+        'Check the order page: the Download button appears there as soon as verification passes, even if the email is delayed.',
+        'Check the slip: an unclear photo or a cropped transaction ID is the most common reason an order waits. Re-upload a clear, complete slip.',
+        'Check the account number: a single wrong digit means the licence was issued for a different account. Message support with the correct number.',
+      ] },
+      { type: 'h2', text: 'An honest note' },
+      { type: 'p', text: 'Delivery is a download and an email, not a physical parcel — there is no courier to track and no shipping delay. If your order shows approved and the download is available, you are ready for the setup guide. If it is still waiting, the reason is almost always one of the four checks above. Message our WhatsApp support with your order details and a screenshot of the slip, and a real person will tell you exactly where your order stands. And once the file is in your hands, follow the safe path: demo first, then a cent account, then live — small.' },
+    ],
+  },
 
 ];
 export function postsFor(blog: BlogKind): BlogPost[] {
