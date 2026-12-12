@@ -3233,6 +3233,61 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
   },
 
+  {
+    blog: 'trading',
+    slug: 'vwap-explained-gold-traders-volume-weighted-average-price',
+    title: 'VWAP Explained: How Gold Traders Use Volume-Weighted Average Price',
+    excerpt:
+      'VWAP shows the average price gold has traded at, weighted by volume. Here is what the line means, why institutions watch it, and how retail traders use it without overcomplicating their charts.',
+    category: 'Indicators',
+    date: '2026-12-12',
+    readMins: 3,
+    content: [
+      { type: 'p', text: 'Most indicators are built from price alone. VWAP is different: it combines price with volume, so it shows the average price at which gold has actually changed hands during the session, with busy periods counting more than quiet ones. That single idea is why large institutions watch it so closely, and why it appears on so many professional gold charts.' },
+      { type: 'h2', text: 'What VWAP actually measures' },
+      { type: 'p', text: 'VWAP stands for Volume-Weighted Average Price. For every candle, the typical price is multiplied by the volume traded, those values are added together, and the total is divided by the total volume so far. The line therefore answers a simple question: if you had bought gold steadily all session, in proportion to how much was trading, what average price would you have paid? Price above VWAP means current buyers are paying more than that session average; price below it means they are paying less.' },
+      { type: 'h2', text: 'Why institutions care about it' },
+      { type: 'list', items: [
+        'Execution quality: a fund that buys below VWAP got a better-than-average price for the session; buying above VWAP means it paid up.',
+        'Fair value reference: price far above VWAP is stretched relative to where most of the session business was actually done.',
+        'Liquidity magnet: because so many orders and algorithms reference VWAP, price often returns to test the line during the session.',
+      ] },
+      { type: 'h2', text: 'How retail gold traders use it' },
+      { type: 'p', text: 'The simplest reading is directional. When XAUUSD holds above a rising VWAP, buyers are in control of the session and pullbacks toward the line often attract support. When price holds below a falling VWAP, sellers are in control and rallies toward the line often meet resistance. Experienced traders use VWAP as a filter first and an entry trigger second, never as a standalone signal, and they combine it with structure: a VWAP test at a known support or resistance level is stronger than either tool alone. It also helps to respect the session — London and New York VWAP matter most for gold because that is where the volume is — and to expect noise around news, since CPI and NFP can push price far from VWAP in seconds while the line needs time to catch up.' },
+      { type: 'p', text: 'VWAP will not predict gold, and no indicator can. What it does well is show where the average participant is positioned right now, which helps you judge whether you are trading with the session or fighting it. Use it intraday, since it resets each session and says little on daily or weekly charts, and treat it as education for reading the market — never as a promise about where price goes next.' },
+    ],
+  },
+  {
+    blog: 'sales',
+    slug: 'primebot-file-safety-verify-ea-download-avoid-fake-copies',
+    title: 'PrimeBot File Safety: How to Verify Your EA Download and Avoid Fake Copies',
+    excerpt:
+      'Fake copies of popular EAs circulate in Telegram groups and file-sharing sites. Here is how to confirm your PrimeBot file is genuine, why the license lock matters, and what to do if a file looks wrong.',
+    category: 'Buying Guide',
+    date: '2026-12-12',
+    readMins: 3,
+    content: [
+      { type: 'p', text: 'Whenever a trading bot becomes popular, copies start appearing in Telegram groups, forums and file-sharing sites. Some are old versions, some are renamed free EAs, and some contain settings or code you would never knowingly run on a funded account. Verifying your file takes two minutes and protects both your money and your license, so it is worth doing before the EA ever touches a live chart.' },
+      { type: 'h2', text: 'Why fake copies are a real risk' },
+      { type: 'list', items: [
+        'Unknown code: a modified EA can trade with hidden lot sizes or ignore the risk settings you chose.',
+        'No license protection: genuine PrimeBot files are locked to your account number; a copy that runs anywhere is not genuine.',
+        'No updates or support: if a fake file misbehaves, there is nobody responsible for fixing it or explaining it.',
+        'Account risk: brokers can restrict accounts running abusive, stolen or otherwise unauthorised software.',
+      ] },
+      { type: 'h2', text: 'How a genuine PrimeBot delivery works' },
+      { type: 'p', text: 'A genuine order is delivered directly to you after payment verification, and the EA file is prepared for your specific MT5 account number. That account-number lock is deliberate: it proves the file was made for you, it stops the file being resold to strangers, and it means support can identify your exact build when you ask for help. If someone offers you a PrimeBot file with no account lock, or offers to unlock one for a fee, you are not dealing with the genuine product.' },
+      { type: 'h2', text: 'A two-minute verification checklist' },
+      { type: 'list', items: [
+        'Confirm the file came from the official PrimeBot delivery channel, not a group repost or a forwarded message.',
+        'Check the file name and version match what your order confirmation says.',
+        'Attach it to a demo chart first and confirm the on-chart display shows your account details correctly.',
+        'Try it on a different account number: a genuine locked file should refuse to trade there.',
+        'Keep your original download and order details backed up together, so reinstalls stay simple later.',
+      ] },
+      { type: 'p', text: 'If the EA asks for unusual permissions, trades symbols it should not, or behaves differently from the documented settings, remove it from the chart and contact support before running it again. Never test an unknown file on a live account just to see what happens — demo exists for exactly that question. Buying through the official channel, keeping your delivery records, and testing on demo first are boring steps, but they are the difference between running a tool you understand and gambling on a file a stranger uploaded.' },
+    ],
+  },
 ];
 export function postsFor(blog: BlogKind): BlogPost[] {
   return BLOG_POSTS.filter((p) => p.blog === blog).sort((a, b) =>
