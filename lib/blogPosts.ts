@@ -3288,6 +3288,60 @@ export const BLOG_POSTS: BlogPost[] = [
       { type: 'p', text: 'If the EA asks for unusual permissions, trades symbols it should not, or behaves differently from the documented settings, remove it from the chart and contact support before running it again. Never test an unknown file on a live account just to see what happens — demo exists for exactly that question. Buying through the official channel, keeping your delivery records, and testing on demo first are boring steps, but they are the difference between running a tool you understand and gambling on a file a stranger uploaded.' },
     ],
   },
+  {
+    blog: 'trading',
+    slug: 'ichimoku-cloud-explained-gold-traders',
+    title: 'Ichimoku Cloud Explained: How Gold Traders Read Trend, Support and Momentum in One View',
+    excerpt:
+      'The Ichimoku Cloud packs trend direction, support and resistance zones and momentum into a single overlay. Here is what each line means and how gold traders actually read it.',
+    category: 'Indicators',
+    date: '2026-12-13',
+    readMins: 3,
+    content: [
+      { type: 'p', text: 'Most indicators answer one question. The Ichimoku Cloud tries to answer three at once: which way is the trend, where might price find support or resistance, and is momentum building or fading? That is why the chart looks busy at first glance, and also why many gold traders keep it on screen once they learn to read it. The system was developed in Japan decades before modern charting software, yet it maps surprisingly well onto a fast, trending market like XAUUSD.' },
+      { type: 'h2', text: 'The five parts, in plain language' },
+      { type: 'list', items: [
+        'Tenkan-sen (conversion line): the midpoint of the last 9 periods. It reacts quickly and shows short-term momentum.',
+        'Kijun-sen (base line): the midpoint of the last 26 periods. It moves more slowly and often acts like a magnet or a line in the sand for the trend.',
+        'Senkou Span A and B: two lines projected 26 periods ahead. The shaded area between them is the cloud itself.',
+        'Chikou Span (lagging span): the current closing price plotted 26 periods back, used to check whether price is clear of past congestion.',
+      ] },
+      { type: 'h2', text: 'Reading the cloud on a gold chart' },
+      { type: 'p', text: 'The simplest reading is position. When price trades above the cloud, the broader bias is usually described as bullish; below the cloud, bearish; inside the cloud, the market is often choppy and directionless. The thickness of the cloud matters too. A thick cloud ahead suggests a wider zone where buyers and sellers previously fought, so price may struggle to pass through it. A thin cloud offers less resistance and can be crossed more easily. Traders also watch the colour change of the future cloud, known as a twist, as an early hint that momentum may be shifting, though a twist alone is never a trade signal.' },
+      { type: 'h2', text: 'Common mistakes beginners make' },
+      { type: 'list', items: [
+        'Treating every line cross as an entry. Tenkan and Kijun crosses inside the cloud are widely considered weak, noisy signals.',
+        'Using default settings on every timeframe without checking how gold behaves there. The classic 9, 26 and 52 settings were designed for a six-day trading week.',
+        'Ignoring the Chikou Span. If the lagging span is buried inside old price action, the path ahead is rarely as clear as the other lines suggest.',
+        'Forcing trades while price sits inside the cloud, where false breakouts are common and stops get hit repeatedly.',
+      ] },
+      { type: 'p', text: 'A sensible way to practise is to put Ichimoku on a demo gold chart and simply label what you see each day: above, below or inside the cloud, thick or thin, and whether the lagging span is free of old price. After a few weeks you will know whether this all-in-one view suits your style better than separate trend and momentum tools. Like every indicator, Ichimoku describes what price has already done; it cannot predict the next move, and it does not remove risk. This article is education only, not financial advice, and trading gold always carries the risk of losing money.' },
+    ],
+  },
+  {
+    blog: 'sales',
+    slug: 'primebot-symbol-names-explained-xauusd-gold-broker-suffixes',
+    title: 'PrimeBot Symbol Names Explained: XAUUSD, GOLD and Broker Suffixes',
+    excerpt:
+      'Your broker may call gold XAUUSD, GOLD, XAUUSDm or something else entirely. Here is why the symbol name on your chart matters before you attach PrimeBot.',
+    category: 'Setup Guide',
+    date: '2026-12-13',
+    readMins: 3,
+    content: [
+      { type: 'p', text: 'One of the most common setup questions new PrimeBot buyers ask has nothing to do with lot sizes or strategy. It is simply: my broker does not show XAUUSD, so where do I attach the bot? Gold is traded under many different symbol names depending on the broker and the account type. You might see XAUUSD, GOLD, XAUUSDm, XAUUSD.raw, GOLDc or similar variations. They can all represent the same underlying gold market, but the name on your MT5 chart still matters, because the EA reads the chart it is attached to.' },
+      { type: 'h2', text: 'Why the exact symbol matters' },
+      { type: 'list', items: [
+        'The EA trades the symbol of the chart it sits on. Attach it to the wrong chart and it will either refuse to trade or, worse, trade a market it was not set up for.',
+        'Suffixes often mark account types. A raw-spread account and a standard account at the same broker can list gold under two different names, with different spreads and commissions.',
+        'Contract size and tick value can differ between symbols and brokers, which changes what a given lot size actually risks. Always check the symbol specification in MT5.',
+        'Trading hours and daily breaks for gold can vary by broker, so the symbol details are also where you confirm when the market pauses.',
+      ] },
+      { type: 'h2', text: 'A two-minute check before you attach PrimeBot' },
+      { type: 'p', text: 'Open Market Watch in MT5, right-click and show all symbols, then search for XAU and GOLD to see every gold variant your account offers. Right-click the candidate symbol and open its specification: confirm the contract size, the minimum lot, the spread type and the trading sessions. Pick the symbol that matches the account type you actually funded, open its chart on the timeframe your setup guide specifies, and attach PrimeBot there. Then watch the on-chart display and the Experts tab for the first minutes to confirm the EA recognises the symbol and reports no errors. Doing this on a demo account first is the honest way to learn your broker naming without risking real money.' },
+      { type: 'h2', text: 'When to ask support instead of guessing' },
+      { type: 'p', text: 'If your broker lists several gold symbols and the specification screens do not make the difference clear, send support a screenshot of Market Watch and the symbol specification before going live. The same applies if the EA display warns about the symbol or the contract size looks unusual compared with the setup guide. Guessing here can mean trading with unintended risk per lot, and no bot setting can compensate for being attached to the wrong instrument. PrimeBot is a tool that follows its settings on the chart you give it; choosing the correct gold symbol, verifying it on demo, and understanding your broker contract details remain your responsibility, and trading always carries risk.' },
+    ],
+  },
 ];
 export function postsFor(blog: BlogKind): BlogPost[] {
   return BLOG_POSTS.filter((p) => p.blog === blog).sort((a, b) =>
