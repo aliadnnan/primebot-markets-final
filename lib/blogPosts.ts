@@ -3342,6 +3342,62 @@ export const BLOG_POSTS: BlogPost[] = [
       { type: 'p', text: 'If your broker lists several gold symbols and the specification screens do not make the difference clear, send support a screenshot of Market Watch and the symbol specification before going live. The same applies if the EA display warns about the symbol or the contract size looks unusual compared with the setup guide. Guessing here can mean trading with unintended risk per lot, and no bot setting can compensate for being attached to the wrong instrument. PrimeBot is a tool that follows its settings on the chart you give it; choosing the correct gold symbol, verifying it on demo, and understanding your broker contract details remain your responsibility, and trading always carries risk.' },
     ],
   },
+  {
+    blog: 'trading',
+    slug: 'pivot-points-explained-gold-traders-daily-levels',
+    title: 'Pivot Points Explained: How Gold Traders Map Daily Support and Resistance',
+    excerpt:
+      'Pivot points turn yesterday high, low and close into a set of levels for today. Here is how the maths works and how gold traders use those lines without treating them as magic.',
+    category: 'Indicators',
+    date: '2026-12-14',
+    readMins: 3,
+    content: [
+      { type: 'p', text: 'Before the London session opens, many gold traders already have lines on their chart. They did not draw them by eye. They calculated them from the previous day high, low and close. Those lines are called pivot points, and they have been used since the days when floor traders needed quick reference levels without a computer. The idea is simple: yesterday range tells you where buyers and sellers were active, so today price is likely to react around related levels. Likely is the important word. Pivot points are a map, not a promise.' },
+      { type: 'h2', text: 'How pivot points are calculated' },
+      { type: 'list', items: [
+        'Pivot point (P): (previous high + previous low + previous close) divided by 3. This is the central level for the new day.',
+        'Resistance 1 (R1): (2 x P) minus previous low. Resistance 2 (R2): P plus (previous high minus previous low).',
+        'Support 1 (S1): (2 x P) minus previous high. Support 2 (S2): P minus (previous high minus previous low).',
+        'Some traders also plot R3 and S3 for extreme days, when a strong news move carries price far beyond the normal range.',
+      ] },
+      { type: 'h2', text: 'How gold traders actually use them' },
+      { type: 'p', text: 'The most common reading is bias. If gold opens and holds above the central pivot, many traders describe the day as leaning bullish and look for pullbacks toward the pivot or S1 rather than chasing price into R1. If price holds below the pivot, the lean is bearish and rallies toward the pivot or R1 are watched as possible selling zones. The second use is planning. R1 and S1 often act as first targets or as places where a move pauses, while R2 and S2 mark a day that is already extended. None of this replaces a stop loss. A level that held three times can fail on the fourth, especially when CPI, Non-Farm Payrolls or a Federal Reserve decision lands and gold reprices in minutes.' },
+      { type: 'h2', text: 'Mistakes that make pivots look useless' },
+      { type: 'list', items: [
+        'Using the wrong day boundary. Brokers close the daily candle at different server times, so two traders can calculate different pivots from the same market.',
+        'Trading every touch. A touch of S1 in a strong downtrend is not automatically a buy signal; context and trend still come first.',
+        'Ignoring how far price has already travelled. Reaching R2 early in the session means the day range is stretched, not that R3 must follow.',
+        'Stacking pivots on top of five other indicators until every price looks supported and resisted at the same time.',
+      ] },
+      { type: 'p', text: 'A clean way to learn pivots is to add them to a demo gold chart for two weeks and write down, each evening, how price behaved at P, R1 and S1. Note the session, the news calendar and whether the trend was clear or choppy. You will quickly see that pivots work best as reference zones inside a plan that already defines risk, entry and exit. They cannot predict the next move, and they do not remove risk. This article is education only, not financial advice, and trading gold always carries the risk of losing money.' },
+    ],
+  },
+  {
+    blog: 'sales',
+    slug: 'primebot-weekly-check-up-15-minute-maintenance-routine',
+    title: 'The PrimeBot Weekly Check-Up: A 15-Minute Maintenance Routine for Bot Owners',
+    excerpt:
+      'A trading bot still needs a human owner. This simple weekly routine checks your terminal, settings, account and logs before small issues become expensive ones.',
+    category: 'Setup Guide',
+    date: '2026-12-14',
+    readMins: 3,
+    content: [
+      { type: 'p', text: 'Buying a bot removes the need to sit in front of charts all day. It does not remove the need to own the setup. Terminals disconnect, VPS machines restart for updates, brokers change trading conditions, and a setting changed in a hurry on Tuesday can still be wrong on Friday. A short weekly check-up, done at the same time each week, catches most of these problems while they are still small. Fifteen calm minutes beats one panicked hour after something has already gone wrong.' },
+      { type: 'h2', text: 'The 15-minute checklist' },
+      { type: 'list', items: [
+        'Terminal: confirm MT5 is logged into the correct account, the connection status shows live prices, and AutoTrading is enabled.',
+        'Chart: confirm PrimeBot is still attached to the correct gold symbol and timeframe, with the on-chart display showing no warnings.',
+        'Settings: compare lot size, multiplier and risk settings against your saved backup. If they differ, find out why before changing anything back.',
+        'Account: check balance, equity, free margin and any open basket. Confirm the numbers match what you expect from the week.',
+        'Logs: open the Experts and Journal tabs and scan for repeated errors, disconnections or rejected orders.',
+        'Environment: if you run on a VPS, confirm it is online, has disk space, and has not scheduled a restart during market hours.',
+      ] },
+      { type: 'h2', text: 'What to write down each week' },
+      { type: 'p', text: 'Keep a one-line weekly note: date, balance, equity, largest drawdown you saw, any setting you changed and why. That note takes a minute and becomes priceless later. When you contact support, those details turn a vague message like the bot behaved strangely into a question that can actually be answered. They also protect you from your own memory. Traders often remember the good week clearly and forget the settings that produced the bad one. A written record keeps decisions honest, and honest records are how a bot owner improves instead of guessing.' },
+      { type: 'h2', text: 'When the check-up finds a problem' },
+      { type: 'p', text: 'Do not fix everything at once. If the terminal disconnected, reconnect and watch the first minutes. If a setting is wrong, correct that one setting and note the time. If open trades are involved and you are unsure, contact support with screenshots of the chart, the Experts tab and your account history before closing anything manually, because manual intervention inside a basket changes how the bot manages the remaining trades. And if the week simply lost money while everything ran correctly, that is market risk, not a maintenance failure. PrimeBot follows its settings; it cannot promise profits, and no routine removes trading risk. What the routine does remove is the avoidable risk of running the wrong setup unnoticed.' },
+    ],
+  },
 ];
 export function postsFor(blog: BlogKind): BlogPost[] {
   return BLOG_POSTS.filter((p) => p.blog === blog).sort((a, b) =>
