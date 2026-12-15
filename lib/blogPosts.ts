@@ -3398,6 +3398,60 @@ export const BLOG_POSTS: BlogPost[] = [
       { type: 'p', text: 'Do not fix everything at once. If the terminal disconnected, reconnect and watch the first minutes. If a setting is wrong, correct that one setting and note the time. If open trades are involved and you are unsure, contact support with screenshots of the chart, the Experts tab and your account history before closing anything manually, because manual intervention inside a basket changes how the bot manages the remaining trades. And if the week simply lost money while everything ran correctly, that is market risk, not a maintenance failure. PrimeBot follows its settings; it cannot promise profits, and no routine removes trading risk. What the routine does remove is the avoidable risk of running the wrong setup unnoticed.' },
     ],
   },
+  {
+    blog: 'trading',
+    slug: 'adx-explained-trend-strength-gold-traders',
+    title: 'ADX Explained: How Gold Traders Measure Trend Strength Without Guessing Direction',
+    excerpt:
+      'The ADX indicator does not tell you where gold is going. It tells you how strongly it is moving, and that difference changes how traders plan entries, stops and expectations.',
+    category: 'Indicators',
+    date: '2026-12-15',
+    readMins: 3,
+    content: [
+      { type: 'p', text: 'Many indicators try to answer one question: is gold going up or down? The Average Directional Index, usually shortened to ADX, answers a different and equally useful question: how strong is the current move, whichever direction it is going? That sounds like a small distinction, but it matters. A weak, drifting market and a strong, trending market behave very differently. Strategies that work in one often bleed slowly in the other. ADX helps traders tell the two apart before they commit money.' },
+      { type: 'h2', text: 'What ADX actually measures' },
+      { type: 'list', items: [
+        'ADX runs from 0 to 100. Low readings, often below 20, suggest a weak or sideways market with no clear trend.',
+        'Readings above roughly 25 suggest a trend is developing. Above 40 the trend is strong, and above 50 it is unusually powerful.',
+        'ADX itself has no direction. It rises in strong uptrends and in strong downtrends alike.',
+        'The companion lines, +DI and -DI, show which side is in control. When +DI is above -DI, buyers have the edge; when -DI is above, sellers do.',
+      ] },
+      { type: 'h2', text: 'How gold traders use it in practice' },
+      { type: 'p', text: 'A common approach is filtering. A trader who follows trends might only take breakout or pullback entries when ADX is above 25 and rising, because that is when follow-through is more likely. When ADX is flat below 20, the same trader may stand aside, reduce size, or switch to range tactics near support and resistance instead of chasing every small push. Another use is managing expectations. When ADX climbs to extreme levels after a long run, the trend is strong but also mature; experienced traders become more careful about adding late, because strong trends eventually pause or reverse, and the last entries often carry the worst prices.' },
+      { type: 'h2', text: 'Mistakes that make ADX confusing' },
+      { type: 'list', items: [
+        'Treating a high ADX as a buy signal. In a crash, ADX can be very high while price falls hard. Direction comes from price and the DI lines, not ADX alone.',
+        'Expecting it to predict turns. ADX is calculated from past price movement, so it confirms strength after a move begins; it does not forecast.',
+        'Using one threshold on every timeframe. A reading that means trend on a daily chart can be noise on a five-minute chart.',
+        'Ignoring news. A single CPI release or Federal Reserve decision can flip gold from quiet to violent in minutes, whatever ADX said beforehand.',
+      ] },
+      { type: 'p', text: 'A sensible way to learn ADX is to add it to a demo gold chart for a few weeks and note the reading at the start of each session, then compare it with how the day actually behaved. You will see that ADX is best used as a context tool inside a plan that already defines risk, entry and exit. It cannot predict the next move and it does not remove risk. This article is education only, not financial advice, and trading gold always carries the risk of losing money.' },
+    ],
+  },
+  {
+    blog: 'sales',
+    slug: 'primebot-settings-backup-save-your-set-file',
+    title: 'PrimeBot Settings Backup: Why Every Owner Should Save a .set File Today',
+    excerpt:
+      'Your PrimeBot settings are part of your setup, not a detail. Saving a settings file takes one minute and can save a reinstall, a computer change or a support conversation later.',
+    category: 'Setup Guide',
+    date: '2026-12-15',
+    readMins: 3,
+    content: [
+      { type: 'p', text: 'Most PrimeBot owners carefully choose their lot size, multiplier and risk settings, then never write them down anywhere except inside the terminal. That works until the day it does not: a VPS is rebuilt, a laptop is replaced, MT5 is reinstalled, or a setting gets changed during a late-night experiment and nobody remembers the original value. A saved settings file, the .set file MT5 uses, turns that bad day into a one-minute restore instead of a guessing game.' },
+      { type: 'h2', text: 'How to save your settings' },
+      { type: 'list', items: [
+        'Open the PrimeBot inputs window on your gold chart in MT5.',
+        'Click Save and store the file with a clear name, for example primebot-gold-2026-12-15.set.',
+        'Keep two copies: one on the trading machine and one somewhere else, such as your email, cloud drive or a USB stick.',
+        'Save a new copy every time you deliberately change settings, and note the date and reason in the file name or a small text note.',
+      ] },
+      { type: 'h2', text: 'When the backup earns its keep' },
+      { type: 'p', text: 'If you reinstall PrimeBot on a new computer, you load the .set file and your exact configuration returns in seconds, instead of rebuilding it from memory and hoping every value is right. If a week goes badly, the dated backups let you compare what actually changed between the good setup and the current one. And when you contact support, sending your settings file and a screenshot of the chart lets the team see your real configuration rather than asking you to type twenty values from memory. That speeds up help and avoids the most common support problem of all: advice given for settings you are not actually running.' },
+      { type: 'h2', text: 'What a backup does not do' },
+      { type: 'p', text: 'A settings file does not back up your license, your account login or your open trades, and it does not make a risky configuration safe. Settings that were too aggressive remain too aggressive after a restore. Keep your license details and broker login stored separately and securely, never share them in screenshots, and treat any settings change as a risk decision, ideally tested on demo first. PrimeBot follows the settings you give it; it cannot promise profits, and no backup removes trading risk. What the backup removes is the avoidable chaos of losing a setup you had already tuned. Save the file today, while everything is working, because that is exactly when backups are worth making.' },
+    ],
+  },
 ];
 export function postsFor(blog: BlogKind): BlogPost[] {
   return BLOG_POSTS.filter((p) => p.blog === blog).sort((a, b) =>
