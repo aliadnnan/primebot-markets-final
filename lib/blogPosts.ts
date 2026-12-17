@@ -3452,6 +3452,55 @@ export const BLOG_POSTS: BlogPost[] = [
       { type: 'p', text: 'A settings file does not back up your license, your account login or your open trades, and it does not make a risky configuration safe. Settings that were too aggressive remain too aggressive after a restore. Keep your license details and broker login stored separately and securely, never share them in screenshots, and treat any settings change as a risk decision, ideally tested on demo first. PrimeBot follows the settings you give it; it cannot promise profits, and no backup removes trading risk. What the backup removes is the avoidable chaos of losing a setup you had already tuned. Save the file today, while everything is working, because that is exactly when backups are worth making.' },
     ],
   },
+  {
+    blog: 'trading',
+    slug: 'parabolic-sar-explained-gold-traders-trailing-stop',
+    title: 'Parabolic SAR Explained: How Gold Traders Read Trend Flips and Trailing Stops',
+    excerpt:
+      'The dots above and below price are not buy and sell signals by themselves. Here is what Parabolic SAR actually measures, where it helps on gold, and where it misleads in sideways markets.',
+    category: 'Indicators',
+    date: '2026-12-17',
+    readMins: 4,
+    content: [
+      { type: 'p', text: 'Open almost any MetaTrader chart, add Parabolic SAR, and you will see a row of small dots hugging the price — below the candles in an uptrend, above them in a downtrend. It looks deceptively simple, and that simplicity is why beginners often treat every flip of the dots as a buy or sell signal. Used that way, Parabolic SAR will chop an account apart in a sideways gold market. Used as what it really is — a trend-following trailing-stop tool — it becomes much more useful.' },
+      { type: 'h2', text: 'What the dots actually mean' },
+      { type: 'p', text: 'SAR stands for Stop And Reverse. The indicator, created by J. Welles Wilder, calculates a stop level that moves closer to price over time. In an uptrend the dots sit below price and rise each candle, accelerating as the trend continues. If price falls through the dots, they flip to above the candles, signalling that the short-term trend has changed direction. The two settings you will see, step and maximum, control how fast the dots chase price: a larger step makes SAR react quickly but flip often, while a smaller step gives a trend more room to breathe.' },
+      { type: 'h2', text: 'Where it helps on gold' },
+      { type: 'list', items: [
+        'Trailing a stop in a clear trend: the rising dots give a mechanical, emotion-free level for moving a stop-loss up as gold climbs.',
+        'Spotting exhaustion: when dots catch up to price after a long run, momentum is fading even if price has not reversed yet.',
+        'Confirming direction with other tools: SAR agreeing with a moving average or ADX reading is stronger evidence than either alone.',
+        'Keeping you out of counter-trend trades: dots above price are a visual reminder that short-term momentum is still down.',
+      ] },
+      { type: 'h2', text: 'Where it misleads' },
+      { type: 'p', text: 'Parabolic SAR assumes a trend exists. Gold spends long stretches ranging sideways, especially in quiet Asian-session hours, and there the dots flip back and forth every few candles. Each flip looks like a signal and most of them fail. News spikes cause the same problem: a sudden $15 jump through the dots may be one headline, not a new trend. This is why experienced traders pair SAR with a trend-strength filter and never trade a flip by itself. Treat the dots as a stop-placement guide inside a plan you already have — with position size and risk decided first — and remember that no indicator removes the risk of trading gold. A practical way to learn it is to load SAR on a demo gold chart for two weeks, mark every flip, and honestly count how many flips in ranging hours would have lost money. That small exercise teaches more than any setting copied from the internet, because you see exactly which market conditions suit the tool and which conditions punish it.' },
+    ],
+  },
+  {
+    blog: 'sales',
+    slug: 'primebot-magic-number-explained-mt5-trades',
+    title: 'PrimeBot Magic Number Explained: How MT5 Tells Your Bot\'s Trades Apart',
+    excerpt:
+      'Every PrimeBot trade carries an ID number called the magic number. Here is what it does, why two bots must never share one, and how to check it in MT5 before you change anything.',
+    category: 'Setup Help',
+    date: '2026-12-17',
+    readMins: 4,
+    content: [
+      { type: 'p', text: 'If you run more than one expert advisor on the same MT5 account, a fair question is: how does each bot know which open trades are its own? The answer is a small setting called the magic number. Every order an EA places is stamped with this number, and the EA only manages — modifies, trails or closes — trades carrying its own stamp. Your manual trades carry a magic number of zero, which is why a correctly set bot leaves them alone.' },
+      { type: 'h2', text: 'Why the number matters' },
+      { type: 'p', text: 'Imagine two gold bots on one account, both using the same magic number. Bot A opens a buy. Bot B sees an open buy with its magic number and may try to manage it with completely different rules — closing it early, adding to it, or counting it toward its own limits. The result looks like random, buggy behaviour, but the real cause is two programs claiming the same trades. The same confusion happens if you attach the same PrimeBot to two gold charts with identical settings: each chart believes every trade is its responsibility.' },
+      { type: 'h2', text: 'Simple rules that prevent problems' },
+      { type: 'list', items: [
+        'One chart, one magic number: every EA instance on the account should have a unique value.',
+        'Write your numbers down: note which magic belongs to which chart, symbol and settings file.',
+        'Do not change the magic number while trades are open: the bot would stop recognising its existing positions.',
+        'If you move to a new account or VPS, keep the same magic numbers so your records stay consistent.',
+        'Check before blaming the bot: unexpected closes are often a second EA or a manual action, not a fault.',
+      ] },
+      { type: 'h2', text: 'How to check it in MT5' },
+      { type: 'p', text: 'Open the EA settings on your chart and look for the magic number input, then compare it with your other charts. In the Toolbox trade history you can also see which trades were opened by an expert. If you are ever unsure, test on a demo account first and watch how trades are labelled before risking real money. PrimeBot follows the settings you give it, including this one, and no setting can promise profits — but a unique magic number per chart removes a whole class of avoidable mistakes, and it takes less than a minute to verify. If you ever contact support about a trade that closed unexpectedly, mentioning the magic number, the symbol and the exact time helps the team identify which chart or program acted, instead of guessing from a screenshot alone. Good records turn a confusing event into a simple explanation, and they protect you from changing settings that were never the problem in the first place.' },
+    ],
+  },
 ];
 export function postsFor(blog: BlogKind): BlogPost[] {
   return BLOG_POSTS.filter((p) => p.blog === blog).sort((a, b) =>
