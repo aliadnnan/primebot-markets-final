@@ -3501,6 +3501,64 @@ export const BLOG_POSTS: BlogPost[] = [
       { type: 'p', text: 'Open the EA settings on your chart and look for the magic number input, then compare it with your other charts. In the Toolbox trade history you can also see which trades were opened by an expert. If you are ever unsure, test on a demo account first and watch how trades are labelled before risking real money. PrimeBot follows the settings you give it, including this one, and no setting can promise profits — but a unique magic number per chart removes a whole class of avoidable mistakes, and it takes less than a minute to verify. If you ever contact support about a trade that closed unexpectedly, mentioning the magic number, the symbol and the exact time helps the team identify which chart or program acted, instead of guessing from a screenshot alone. Good records turn a confusing event into a simple explanation, and they protect you from changing settings that were never the problem in the first place.' },
     ],
   },
+  {
+    blog: "trading",
+    slug: "cci-explained-gold-traders-extremes",
+    title: "CCI Explained: How Gold Traders Read Extremes With the Commodity Channel Index",
+    excerpt:
+      "The Commodity Channel Index measures how far gold has stretched from its average price. Here is how traders read the +100 and -100 zones, spot divergence, and avoid its common traps.",
+    category: "Indicators",
+    date: "2026-12-18",
+    readMins: 4,
+    content: [
+      { type: "p", text: "Most indicators on a gold chart answer one of two questions: which direction is price moving, or how fast? The Commodity Channel Index, usually shortened to CCI, answers a third question that traders often forget to ask: how far has price stretched away from its own recent average? Developed by Donald Lambert in 1980 for commodity markets, CCI compares the current price with a moving average of typical price and scales the difference by how much price normally wanders. The result is a single line that swings above and below zero, and it behaves differently from RSI or Stochastic in ways worth understanding before you add it to a chart." },
+      { type: "h2", text: "Reading the +100 and -100 zones" },
+      { type: "p", text: "Unlike RSI, CCI has no fixed ceiling or floor. Readings above +100 mean gold is trading well above its recent average, and readings below -100 mean it is well below. Beginners often treat +100 as overbought and sell immediately, but on gold that is frequently a mistake: during a strong London or New York trend, CCI can sit above +100 for hours while price keeps climbing. The zone tells you the move is stretched relative to recent history, not that it must reverse. In a ranging market the same reading means something different, because price has repeatedly returned to the middle. Context first, signal second." },
+      { type: "h2", text: "Three practical ways traders use it" },
+      { type: 'list', items: [
+        "Trend confirmation: CCI crossing up through +100 alongside higher highs suggests momentum is genuinely strong, not just noise.",
+        "Pullback timing: in an uptrend, a dip of CCI toward zero or slightly below, while price holds support, can mark a pause rather than a reversal.",
+        "Divergence: price makes a new high while CCI makes a lower high, warning that the push is losing energy even though the chart still looks strong.",
+        "Range extremes: in sideways conditions, turns down from above +100 or up from below -100 near known support and resistance are more meaningful than the same turns mid-range.",
+      ] },
+      { type: "p", text: "The default period is 20, and it is a sensible starting point on H1 and H4 gold charts. Shorter periods such as 14 react faster but whipsaw more during quiet Asian-session hours, when gold drifts and CCI crosses zero repeatedly for no real reason. Longer periods smooth the line but lag behind news-driven moves. Whatever you choose, test it on a demo chart across both trending and ranging weeks, because an indicator tuned only on one strong trend will disappoint you in the first sideways month. Also remember that a single US data release can throw CCI to an extreme in one candle; that spike describes the shock, not a tradeable pattern." },
+      { type: "h2", text: "Where CCI misleads" },
+      { type: "p", text: "CCI is a measurement of distance from an average, so it inherits every weakness of averages: after a violent move, the average itself shifts and readings can look calm while price is still dangerous. It also says nothing about position size, stop placement or whether a trade is worth taking at all. Use it as one witness among several \u2014 price structure, support and resistance, the economic calendar \u2014 and decide your risk before you look at any indicator. No oscillator removes the risk of trading gold, but a trader who understands what CCI actually measures will at least stop asking it questions it cannot answer." },
+    ],
+  },
+  {
+    blog: "sales",
+    slug: "primebot-holiday-trading-christmas-new-year-hours",
+    title: "Running PrimeBot Over Christmas and New Year: Holiday Hours, Thin Markets and What to Check",
+    excerpt:
+      "Gold markets slow down and close early around Christmas and New Year. Here is what holiday trading means for your PrimeBot, and a short checklist before the festive break.",
+    category: "Setup Help",
+    date: "2026-12-18",
+    readMins: 4,
+    content: [
+      { type: "p", text: "Every December the same question reaches PrimeBot support: should I leave my bot running over Christmas? It is a fair question, because the market your bot trades in late December is not the same market it traded in November. Gold still moves, but fewer banks and funds are active, trading hours shrink, and spreads can widen without warning. Your PrimeBot will keep following its settings exactly as programmed \u2014 the decision you need to make is whether those settings still suit holiday conditions, and that decision is yours to make with clear information rather than guesswork." },
+      { type: "h2", text: "What actually changes in the holidays" },
+      { type: 'list', items: [
+        "Early closes: many brokers close gold early on 24 and 31 December, and markets are shut on 25 December and 1 January.",
+        "Thin liquidity: with fewer participants, a modest order can move price further than usual, and slippage becomes more likely.",
+        "Wider spreads: the gap between buy and sell prices often grows, especially near the daily close and around the early-close hours.",
+        "Quiet charts, sudden jumps: long flat stretches can end with a sharp move when one large order arrives.",
+        "Different broker schedules: every broker publishes its own holiday hours, so check your broker announcement rather than assuming.",
+      ] },
+      { type: "h2", text: "Your options, honestly explained" },
+      { type: "p", text: "There is no single correct choice, and anyone who promises one is guessing. Some owners pause their bot for the quietest days and restart in the first full week of January, accepting missed moves in exchange for avoiding thin-market surprises. Others keep running with reduced lot sizes, so any holiday jump costs less while the strategy stays active. Others run unchanged because their settings were tested across previous Decembers. What matters is that the choice is deliberate: check your open trades, your drawdown limits and your account balance, then decide. If you pause, pause properly \u2014 disable AutoTrading or remove the EA from the chart, and note the date you plan to restart so the bot is not forgotten in January." },
+      { type: "h2", text: "A five-minute holiday checklist" },
+      { type: 'list', items: [
+        "Read your broker holiday schedule and note the early-close and closed days for gold.",
+        "Check open positions and decide whether you are comfortable holding them over a market closure.",
+        "Save a backup of your current settings file before changing anything for the holidays.",
+        "If you reduce lot size or pause, write down exactly what you changed and when you will restore it.",
+        "Make sure your VPS or computer will stay powered and connected if the bot keeps running.",
+        "Confirm your account has enough margin headroom for a sudden holiday price jump.",
+      ] },
+      { type: "p", text: "PrimeBot does not know it is Christmas; it only knows price, spread and its settings. Holiday markets are not automatically dangerous, but they are different, and different conditions deserve a conscious decision rather than a forgotten chart. No setting can promise profits in any week of the year, and thin December liquidity is a reason for extra caution, not extra confidence. Spend five minutes on the checklist above, make your choice, and then enjoy the break knowing your account is running exactly the way you intended \u2014 or safely paused until normal markets return." },
+    ],
+  },
 ];
 export function postsFor(blog: BlogKind): BlogPost[] {
   return BLOG_POSTS.filter((p) => p.blog === blog).sort((a, b) =>
