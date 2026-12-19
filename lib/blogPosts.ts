@@ -3559,6 +3559,66 @@ export const BLOG_POSTS: BlogPost[] = [
       { type: "p", text: "PrimeBot does not know it is Christmas; it only knows price, spread and its settings. Holiday markets are not automatically dangerous, but they are different, and different conditions deserve a conscious decision rather than a forgotten chart. No setting can promise profits in any week of the year, and thin December liquidity is a reason for extra caution, not extra confidence. Spend five minutes on the checklist above, make your choice, and then enjoy the break knowing your account is running exactly the way you intended \u2014 or safely paused until normal markets return." },
     ],
   },
+  {
+    blog: "trading",
+    slug: "heikin-ashi-candles-explained-gold-traders",
+    title: "Heikin Ashi Candles Explained: Smoother Trend Reading for Gold Traders",
+    excerpt:
+      "Heikin Ashi candles average price to filter out noise, making gold trends easier to see. Here is how they are calculated, what they hide, and how traders use them safely.",
+    category: "Chart Reading",
+    date: "2026-12-19",
+    readMins: 4,
+    content: [
+      { type: "p", text: "Open a gold chart on a busy afternoon and the candles can look like static: green, red, green, red, each one arguing with the last. Heikin Ashi candles were designed to quiet that argument. Instead of plotting the raw open, high, low and close of each period, they plot averaged values, so the chart shows the underlying direction more clearly. The trade-off is real, though: the prices you see are not the prices you can trade at. Understanding both sides is what makes this chart type useful instead of misleading." },
+      { type: "h2", text: "How Heikin Ashi candles are calculated" },
+      { type: "p", text: "Each Heikin Ashi candle is built from four modified values. The close is the average of the real open, high, low and close. The open is the midpoint of the previous Heikin Ashi candle's open and close. The high and low take the highest and lowest of the real high or low and those two averaged values. Because every candle depends on the one before it, the chart has memory: a strong trend produces a long run of same-coloured candles with small wicks on the trend side, while indecision produces small bodies with wicks on both ends. Nothing here predicts the future; it simply smooths what already happened." },
+      { type: "h2", text: "What traders look for" },
+      { type: 'list', items: [
+        "Long green candles with little or no lower wick: buyers are firmly in control of the trend.",
+        "Long red candles with little or no upper wick: sellers are firmly in control.",
+        "Small bodies with wicks on both sides: momentum is fading and a pause or reversal may be near.",
+        "A colour change after a long run: an early warning to tighten risk, not an automatic entry signal.",
+        "Cleaner pullbacks: shallow counter-colour candles inside a trend often mark pauses rather than reversals.",
+      ] },
+      { type: "p", text: "On gold, Heikin Ashi is most popular on H1 and H4 charts, where the London and New York sessions produce trends worth following. During the quiet Asian session the same smoothing can make a lifeless range look like a gentle trend, which tempts traders into positions the market never really offered. Session context still matters, and so does the economic calendar: no candle type protects a trade from a CPI or NFP spike." },
+      { type: "h2", text: "The trap: prices that are not real" },
+      { type: "p", text: "The biggest beginner mistake is reading stop-loss and entry levels directly off a Heikin Ashi chart. The averaged open and close may sit several dollars away from where gold actually traded, so a stop placed at a Heikin Ashi low can be triggered far earlier, or later, than expected. Gaps are also hidden: an overnight jump can disappear inside the averaging, making Monday's open look calmer than it was. The safe habit is simple: use Heikin Ashi to judge trend direction and patience, then switch to regular candles to place entries, stops and targets at real prices." },
+      { type: "p", text: "Heikin Ashi will not tell you where gold goes next, and it was never meant to. What it does well is stop you from reacting to every noisy candle inside a healthy trend, which is where many gold accounts quietly bleed. Pair it with support and resistance, honest position sizing and a demo-tested plan, and it becomes a calm second opinion on your chart. Trading gold always carries risk, and no chart type removes it, but reading the trend clearly is a skill worth building before risking real money." },
+    ],
+  },
+  {
+    blog: "sales",
+    slug: "primebot-after-mt5-update-checklist",
+    title: "After MetaTrader Updates Itself: A PrimeBot Owner's Five-Minute Checklist",
+    excerpt:
+      "MT5 occasionally updates in the background and restarts. Here is exactly what to check afterwards so your PrimeBot keeps running with the settings you chose.",
+    category: "Setup Help",
+    date: "2026-12-19",
+    readMins: 4,
+    content: [
+      { type: "p", text: "MetaTrader 5 updates itself quietly. You may open your terminal one morning, see a slightly different build number, and wonder whether anything changed for your PrimeBot. In most cases nothing breaks: your EA file, your settings and your license stay exactly where they were. But an update usually involves a restart, and restarts are where small problems hide — a chart that did not reload, AutoTrading left switched off, or a terminal that came back logged into a different account. Five minutes of checking removes the guesswork." },
+      { type: "h2", text: "What an MT5 update can and cannot change" },
+      { type: 'list', items: [
+        "It can restart the terminal, so charts and EAs reload — or occasionally fail to reload cleanly.",
+        "It can reset the AutoTrading button state, which stops every EA until you switch it back on.",
+        "It cannot change your PrimeBot settings file, your lot sizes or your license lock.",
+        "It cannot close or modify your open trades; those live on your broker's server, not in the terminal.",
+        "It can change menus and defaults in MT5 itself, which sometimes confuses owners looking for familiar options.",
+      ] },
+      { type: "h2", text: "The five-minute checklist" },
+      { type: 'list', items: [
+        "Confirm the account number in the Navigator matches the account your PrimeBot license is locked to.",
+        "Check the AutoTrading button in the toolbar is enabled, and the smiley face on your chart is smiling, not sad.",
+        "Open the Experts and Journal tabs and look for fresh error messages after the restart time.",
+        "Verify the symbol on the chart is still your broker's gold symbol, suffix included, and the timeframe is unchanged.",
+        "Compare your EA inputs against your saved .set backup, especially start lot, multiplier and magic number.",
+        "Confirm open positions in the Toolbox match what you expect, so nothing surprises you later.",
+      ] },
+      { type: "p", text: "If you run PrimeBot on a VPS, do this check by logging into the VPS after any update notice, not from your phone app: the mobile app shows trades, but it cannot show whether the EA on the VPS chart is actually armed. Owners who skip this step sometimes discover days later that AutoTrading was off since the update, while they believed the bot was working. The opposite mistake also happens — assuming the bot traded badly, when in fact it never traded at all." },
+      { type: "h2", text: "When to contact support" },
+      { type: "p", text: "If the checklist reveals an error you do not recognise, note the exact message, the time it appeared and your MT5 build number from Help, then About, before contacting PrimeBot support. That detail lets the team tell a harmless restart message from a real problem in one reply instead of three. And keep perspective: an MT5 update is routine maintenance by MetaQuotes, not a fault in your bot, and no update changes the fundamental truth that trading involves risk and no software can promise profits. A calm five-minute check after each update keeps your setup exactly as you intended it." },
+    ],
+  },
 ];
 export function postsFor(blog: BlogKind): BlogPost[] {
   return BLOG_POSTS.filter((p) => p.blog === blog).sort((a, b) =>
