@@ -3619,6 +3619,68 @@ export const BLOG_POSTS: BlogPost[] = [
       { type: "p", text: "If the checklist reveals an error you do not recognise, note the exact message, the time it appeared and your MT5 build number from Help, then About, before contacting PrimeBot support. That detail lets the team tell a harmless restart message from a real problem in one reply instead of three. And keep perspective: an MT5 update is routine maintenance by MetaQuotes, not a fault in your bot, and no update changes the fundamental truth that trading involves risk and no software can promise profits. A calm five-minute check after each update keeps your setup exactly as you intended it." },
     ],
   },
+  {
+    blog: "trading",
+    slug: "donchian-channels-explained-gold-traders-breakout-bands",
+    title: "Donchian Channels Explained: How Gold Traders Read Breakout Bands",
+    excerpt:
+      "Donchian Channels draw a band around the highest high and lowest low of recent candles. Here is how gold traders use them to spot breakouts, trend direction and honest stop levels.",
+    category: "Chart Reading",
+    date: "2026-12-20",
+    readMins: 4,
+    content: [
+      { type: "p", text: "Most indicators average prices, smooth them, or run them through formulas that take a while to trust. Donchian Channels do none of that. They simply draw two lines: the highest high of the last N candles, and the lowest low of the last N candles, with a middle line halfway between them. The result is a band that contains every recent price. When gold breaks out of that band, something genuinely new has happened: price has gone somewhere it has not been in the whole lookback period. That simplicity is why trend-following traders have used this tool for decades." },
+      { type: "h2", text: "How the channel is built" },
+      { type: 'list', items: [
+        "Upper band: the highest high of the last N periods, commonly 20 on a daily chart.",
+        "Lower band: the lowest low of the last N periods.",
+        "Middle line: the average of the two bands, a rough centre of the recent range.",
+        "The bands stay flat while price moves inside them, and step up or down only when a new extreme is made.",
+      ] },
+      { type: "p", text: "On a gold chart, a 20-period Donchian Channel on H4 covers roughly three to four trading days, which suits swing-style reading. A 55-period channel is the classic longer trend filter. Shorter settings, such as 10, react faster but break far more often in sideways markets. There is no magic number: the setting simply defines what the word breakout means for your timeframe, and it should match how long you honestly plan to hold a trade." },
+      { type: "h2", text: "What traders look for" },
+      { type: 'list', items: [
+        "A close above the upper band: buyers have pushed gold beyond its recent range, a possible trend start.",
+        "A close below the lower band: sellers have done the same in the opposite direction.",
+        "Price riding the upper band: a strong, persistent uptrend rather than a one-candle spike.",
+        "A narrow channel: volatility has compressed, and a larger move often follows, though direction is unknown.",
+        "Price crossing the middle line after a breakout: momentum is fading and the trend idea deserves a review.",
+      ] },
+      { type: "h2", text: "The honest weaknesses" },
+      { type: "p", text: "Donchian breakouts fail often in ranging markets. Gold can poke above the band during the London open, trigger entries, then fall straight back inside by the New York session. News spikes are worse: a CPI release can print a new 20-period high in one candle that means nothing an hour later. The channel also tells you nothing about how far a move will go, and entering at a fresh extreme means your stop loss, placed back inside the band, can be uncomfortably wide. Traders who use this tool well accept many small false starts, size positions so each failure is cheap, and let the occasional real trend pay for them. That is a temperament choice, not a guarantee." },
+      { type: "p", text: "Used calmly, Donchian Channels answer one question very clearly: is gold actually making new ground, or just bouncing inside an old range? Pair that answer with support and resistance, the economic calendar and honest position sizing, and test any rule on demo before risking real money. Trading gold always carries risk, and no band on a chart removes it, but a tool this simple is hard to misunderstand, and that is a genuine virtue for beginners." },
+    ],
+  },
+  {
+    blog: "sales",
+    slug: "primebot-slippage-explained-fill-price-differs",
+    title: "PrimeBot and Slippage: Why Your Fill Price Can Differ From the Chart",
+    excerpt:
+      "Sometimes a trade opens a few points away from the price you expected. That gap is slippage. Here is what causes it, when it is normal, and what PrimeBot owners can check.",
+    category: "Setup Help",
+    date: "2026-12-20",
+    readMins: 4,
+    content: [
+      { type: "p", text: "Every PrimeBot owner eventually notices it: the chart showed one price, but the trade in the terminal opened slightly higher or lower. That difference is called slippage, and it is a normal part of live trading, not a fault in your bot. Understanding where it comes from stops two common mistakes: blaming the EA for market conditions, and ignoring slippage that really is a warning sign about a broker or a connection." },
+      { type: "h2", text: "What causes slippage" },
+      { type: 'list', items: [
+        "Fast markets: during news releases gold can move several dollars in seconds, faster than any order can travel.",
+        "Thin liquidity: late-night and holiday sessions have fewer buyers and sellers, so prices jump between ticks.",
+        "Connection delay: the distance and speed between your VPS or computer and the broker server adds milliseconds that matter in a spike.",
+        "Broker execution: some brokers fill at the next available price, which in a fast move is simply a different price.",
+      ] },
+      { type: "p", text: "Slippage works both ways. Sometimes the fill is worse than expected, sometimes better, and honest reporting includes both. On a quiet gold session with a decent broker, fills are usually at or very near the requested price. Around CPI, NFP or FOMC announcements, wider gaps are expected, which is one reason many PrimeBot owners use news-aware settings or simply accept that those minutes are the most expensive of the week. No EA, ours or anyone else's, can promise an exact fill price in a moving market." },
+      { type: "h2", text: "How to check your own fills" },
+      { type: 'list', items: [
+        "Open the MT5 Journal tab and note the price in the order request next to the price in the confirmation.",
+        "Compare a quiet session against a news session before judging whether your slippage is unusual.",
+        "Check your ping to the broker server in the bottom-right of MT5; a VPS near the server usually lowers it.",
+        "Watch whether slippage is always against you and never in your favour, which deserves a question to the broker.",
+        "Keep screenshots with timestamps if you contact support, so the exact trade can be traced.",
+      ] },
+      { type: "p", text: "If slippage suddenly grows after months of clean fills, check the boring causes first: a VPS that moved region, a home internet connection that degraded, or a broker that changed its server location. Also confirm you are still on the gold symbol and account type you started with, because symbol suffixes and account changes quietly alter execution. Small, occasional slippage in fast markets is the cost of trading a live instrument. Large, one-sided slippage in quiet markets is information, and it usually points at the broker or the connection rather than the bot. Trading always carries risk, and execution costs are part of that risk, so measure them honestly instead of assuming every fill should match the chart to the cent." },
+    ],
+  },
 ];
 export function postsFor(blog: BlogKind): BlogPost[] {
   return BLOG_POSTS.filter((p) => p.blog === blog).sort((a, b) =>
