@@ -3834,6 +3834,55 @@ export const BLOG_POSTS: BlogPost[] = [
       { type: "p", text: "Start with the free checks: use a wired connection instead of Wi-Fi where possible, close heavy downloads on the trading machine, and confirm in MT5 that you are connected to the broker server closest to you, since some brokers offer several access points. If ping stays high because of geography, that is the honest case for a VPS located near the broker server: the bot then runs beside the market instead of across an ocean, and your home internet only needs to reach the VPS when you check in. Whatever you choose, measure before and after, keep the Journal tab as your evidence, and remember that execution quality is one cost among several. PrimeBot cannot promise exact fills in a moving market, but giving it a fast, stable connection removes a handicap no settings change can compensate for." },
     ],
   },
+  {
+    blog: "trading",
+    slug: "williams-percent-r-explained-gold-traders-momentum",
+    title: "Williams %R Explained: How Gold Traders Read Momentum on an Upside-Down Scale",
+    excerpt:
+      "Williams %R looks like Stochastic turned upside down, running from 0 to -100. Here is how gold traders read its extremes without treating every reading as a reversal signal.",
+    category: "Indicators",
+    date: "2026-12-24",
+    readMins: 4,
+    content: [
+      { type: "p", text: "Add Williams %R to a gold chart in MetaTrader 5 and the first thing you notice is that the scale looks wrong. Instead of running from 0 at the bottom to 100 at the top, it runs from 0 at the top down to -100 at the bottom. That is not a bug. Developed by trader Larry Williams, the indicator measures where the latest close sits inside the high-low range of the last 14 candles by default. A reading near 0 means gold closed near the top of its recent range. A reading near -100 means it closed near the bottom. Everything else is interpretation." },
+      { type: "h2", text: "Reading the zones without fooling yourself" },
+      { type: "list", items: [
+        "Above -20: gold is closing near its recent highs. Textbooks call this overbought, but in a strong uptrend it can stay there for days.",
+        "Below -80: gold is closing near its recent lows, the oversold zone. In a strong downtrend, oversold can stay oversold.",
+        "Around -50: the close sits mid-range, which usually means neither buyers nor sellers are pressing hard.",
+        "Crossing back out of a zone often matters more than entering it: rising back above -80 shows the close lifting off the range lows.",
+      ] },
+      { type: "h2", text: "Why gold traders like it, and where it misleads" },
+      { type: "p", text: "Williams %R reacts fast because it uses the raw close against the recent extremes, with no smoothing. On XAUUSD that speed is useful in ranging markets, where price bounces between obvious support and resistance and the indicator swings cleanly from one zone to the other. It is far less reliable when gold trends hard after a data release or a central-bank headline. Then the reading pins itself above -20 while price keeps climbing, and anyone selling purely because the indicator says overbought is fighting the strongest force on the chart. The indicator describes where price closed inside its range; it never promises the range will reverse." },
+      { type: "h2", text: "Using it honestly alongside structure" },
+      { type: "p", text: "A sensible educational approach is to let market structure decide direction and let Williams %R describe timing. In an uptrend of higher highs and higher lows, a dip of %R below -80 during a pullback, followed by a climb back above -80 near a support level, simply confirms that buyers defended the area. In a sideways market, extremes near known resistance or support carry more weight than extremes in the middle of nowhere. Change the period and the personality changes too: shorter settings whipsaw in noise, longer settings lag. Whatever you choose, test it on demo, keep risk per trade small and fixed, and remember this is education, not financial advice. Trading gold always carries risk, and no oscillator removes it." },
+    ],
+  },
+  {
+    blog: "sales",
+    slug: "primebot-account-security-mt5-login-vps-license",
+    title: "PrimeBot Account Security: Protecting Your MT5 Login, VPS and License",
+    excerpt:
+      "Your bot is only as safe as the accounts around it. Simple habits that protect your MT5 login, your VPS and your PrimeBot license from the mistakes scammers rely on.",
+    category: "Setup Help",
+    date: "2026-12-24",
+    readMins: 4,
+    content: [
+      { type: "p", text: "PrimeBot runs on your own MetaTrader 5 account, under your own control. That design is deliberate: nobody trades your account for you, and support will never ask for your MT5 password. It also means the security of the whole setup rests on a few logins you own: your broker account, the computer or VPS where MT5 runs, your email, and the details tied to your PrimeBot license. Protecting those four things takes an afternoon at most, and it closes the doors that account theft and license scams actually use." },
+      { type: "h2", text: "The habits that matter most" },
+      { type: "list", items: [
+        "Use a unique, long password for your MT5 account and a different one for your broker client area. Never reuse your email password anywhere near trading.",
+        "Turn on two-factor authentication wherever it is offered: broker client area, email and VPS provider account first.",
+        "Know the difference between your MT5 master password, which can trade, and the investor password, which only allows viewing. Share neither, but never hand out the master one.",
+        "Download MT5 only from your broker or MetaQuotes, and PrimeBot files only through your official delivery channel. Fake copies are a known scam route.",
+        "Keep Windows, MT5 and your browser updated on the machine that runs the bot, and do not use that machine for random downloads.",
+      ] },
+      { type: "h2", text: "VPS and license details" },
+      { type: "p", text: "If PrimeBot runs on a VPS, treat that server like your trading desk, because it is. Change any default password the provider issued, use the strongest login method they offer, and keep a note of which account number and broker server your license is locked to. That record matters twice: it speeds up support if you change broker or account, and it lets you spot instantly if someone contacts you claiming a problem with a license detail that does not match yours. Screenshots you share for support should show settings and journal messages, never passwords, and it is worth blurring your account number in public groups even though it cannot be used to trade by itself." },
+      { type: "h2", text: "Red flags to walk away from" },
+      { type: "p", text: "Be suspicious of anyone who offers to install or tune your bot in exchange for your MT5 master password, anyone selling a copied PrimeBot at a deep discount, and any message asking you to pay again to keep an existing license active outside the official checkout. Legitimate help works from your screenshots, your journal tab and your settings file, all of which you can share safely. If you ever suspect a login has leaked, change the broker and MT5 passwords first, then contact support with your account number so your license record can be checked. A few careful habits keep the bot, the account and the license exactly where they belong: under your control." },
+    ],
+  },
 ];
 export function postsFor(blog: BlogKind): BlogPost[] {
   return BLOG_POSTS.filter((p) => p.blog === blog).sort((a, b) =>
