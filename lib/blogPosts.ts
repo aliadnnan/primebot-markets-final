@@ -3883,6 +3883,58 @@ export const BLOG_POSTS: BlogPost[] = [
       { type: "p", text: "Be suspicious of anyone who offers to install or tune your bot in exchange for your MT5 master password, anyone selling a copied PrimeBot at a deep discount, and any message asking you to pay again to keep an existing license active outside the official checkout. Legitimate help works from your screenshots, your journal tab and your settings file, all of which you can share safely. If you ever suspect a login has leaked, change the broker and MT5 passwords first, then contact support with your account number so your license record can be checked. A few careful habits keep the bot, the account and the license exactly where they belong: under your control." },
     ],
   },
+  {
+    blog: "trading",
+    slug: "money-flow-index-explained-gold-traders",
+    title: "Money Flow Index Explained: A Volume-Weighted RSI for Gold Traders",
+    excerpt:
+      "The Money Flow Index looks like RSI but adds tick volume to the calculation. Here is what that changes on a gold chart, and why its extremes still need context.",
+    category: "Indicators",
+    date: "2026-12-25",
+    readMins: 4,
+    content: [
+      { type: "p", text: "The Money Flow Index, usually shortened to MFI, is often described as a volume-weighted version of the Relative Strength Index. Like RSI, it runs from 0 to 100 and is commonly read with 80 as an overbought zone and 20 as an oversold zone. The difference is in what feeds the number. RSI looks only at price gains and losses. MFI looks at the typical price of each candle, multiplies it by tick volume, and asks whether money appears to be flowing into gold or out of it over the chosen period, 14 candles by default." },
+      { type: "h2", text: "How the reading is built" },
+      { type: "list", items: [
+        "Typical price: the average of each candle high, low and close, rather than the close alone.",
+        "Raw money flow: typical price multiplied by tick volume for that candle.",
+        "Positive flow: candles where the typical price rose compared with the previous candle.",
+        "Negative flow: candles where the typical price fell. The ratio between the two becomes the 0 to 100 reading.",
+        "Above 80 suggests strong buying pressure; below 20 suggests strong selling pressure. Neither word means price must reverse.",
+      ] },
+      { type: "h2", text: "What tick volume means on XAUUSD" },
+      { type: "p", text: "Gold traded through a retail broker has no single central exchange tape, so MetaTrader 5 supplies tick volume: a count of price updates, not a count of ounces changing hands. That makes MFI on XAUUSD an activity-weighted momentum tool rather than a true measure of institutional money. Busy candles during the London and New York overlap naturally carry more ticks than quiet Asian-session candles. Comparing MFI readings across very different sessions, or across two brokers with different feeds, can therefore mislead. Used on one chart, from one broker, in similar hours, it is far more consistent." },
+      { type: "h2", text: "Using it without fooling yourself" },
+      { type: "p", text: "In a strong gold uptrend, MFI can stay above 80 while price keeps climbing, just as RSI can. Selling simply because the number looks high means fighting the trend with a description of that same trend. A more honest educational use is context: in a sideways market, an MFI extreme near a well-tested support or resistance level tells you pressure has been one-sided into a level that has mattered before. Divergence, where price makes a new high while MFI makes a lower high, is worth noticing as a warning that momentum is cooling, but it is not a sell signal by itself and it can persist through several more highs." },
+      { type: "p", text: "A calm way to practise: add MFI below a gold chart you already understand, keep the default period at first, and mark where it crossed 80 and 20 over the last few weeks. Note what market structure was doing at those moments: trending, ranging, or reacting to news. That small study teaches more than any setting copied from a forum. Keep risk per trade small and fixed, test any idea on demo first, and remember this article is education, not financial advice. No oscillator, volume-weighted or not, removes the risk of trading gold." },
+    ],
+  },
+  {
+    blog: "sales",
+    slug: "primebot-balance-vs-equity-mt5-open-trades",
+    title: "PrimeBot Balance vs Equity: Why the Two Numbers in MT5 Rarely Match While Trades Are Open",
+    excerpt:
+      "New PrimeBot owners often worry when balance and equity disagree. The difference is simply your open trades, and understanding it makes every other MT5 number easier to read.",
+    category: "Setup Help",
+    date: "2026-12-25",
+    readMins: 4,
+    content: [
+      { type: "p", text: "Open MetaTrader 5 while PrimeBot has trades running and you will see two headline numbers that rarely agree: balance and equity. Balance is the settled money in the account after closed trades, deposits and withdrawals. Equity is balance plus or minus the floating result of every trade still open right now. If the bot is holding a basket that is temporarily down, equity sits below balance. If open trades are in profit, equity sits above it. Neither number is broken, and the gap between them is information, not an error." },
+      { type: "h2", text: "The four numbers worth knowing" },
+      { type: "list", items: [
+        "Balance: closed results only. It changes when a trade closes, or when you deposit or withdraw.",
+        "Equity: balance plus floating profit or loss on open trades. It moves with every tick.",
+        "Margin: the amount your broker holds aside to keep open positions running.",
+        "Free margin: equity minus margin, the cushion left before margin pressure begins.",
+        "Margin level: equity divided by margin as a percentage, the figure brokers watch for stop-out rules.",
+      ] },
+      { type: "h2", text: "Why this matters for bot owners" },
+      { type: "p", text: "A strategy that closes groups of trades together can show a calm balance for hours while equity dips and recovers underneath. Judging the bot by balance alone hides that journey; judging it by one equity screenshot at the worst moment exaggerates it. The honest picture comes from watching both over days: how far equity typically travels from balance, how long baskets stay open, and whether free margin stays comfortable for your account size and settings. That is also why screenshots sent to support are most useful when they show the full terminal, including equity and margin, rather than a cropped balance figure." },
+      { type: "h2", text: "Honest expectations" },
+      { type: "p", text: "Floating drawdown is a normal part of many automated strategies, and it is also real risk while it lasts. A demo account is the right place to watch this behaviour first, because demo equity dips teach the same lesson without costing money, even though demo fills and emotions differ from live trading. If the equity swings you see on demo would keep you awake on live, the settings or the account size need adjusting before real money is involved, not after. No bot, PrimeBot included, can promise that equity will only move in one direction." },
+      { type: "p", text: "A simple routine helps: check balance and equity together once or twice a day, note the largest gap you observe each week, and compare it with the risk you planned for. If the gap ever looks far larger than your settings should allow, pause and ask support with a full screenshot and your journal messages before changing anything. Understanding these two numbers turns MT5 from a source of anxiety into a dashboard you can actually read, which is exactly what a bot owner needs." },
+    ],
+  },
 ];
 export function postsFor(blog: BlogKind): BlogPost[] {
   return BLOG_POSTS.filter((p) => p.blog === blog).sort((a, b) =>
