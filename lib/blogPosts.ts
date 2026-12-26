@@ -3935,6 +3935,58 @@ export const BLOG_POSTS: BlogPost[] = [
       { type: "p", text: "A simple routine helps: check balance and equity together once or twice a day, note the largest gap you observe each week, and compare it with the risk you planned for. If the gap ever looks far larger than your settings should allow, pause and ask support with a full screenshot and your journal messages before changing anything. Understanding these two numbers turns MT5 from a source of anxiety into a dashboard you can actually read, which is exactly what a bot owner needs." },
     ],
   },
+  {
+    blog: "trading",
+    slug: "aroon-indicator-explained-gold-traders",
+    title: "Aroon Indicator Explained: How Gold Traders Measure Time Since the Last High and Low",
+    excerpt:
+      "Most indicators ask how far gold moved. Aroon asks a different question: how long ago did the highest high and lowest low happen? That timing view makes it a useful trend check.",
+    category: "Indicators",
+    date: "2026-12-26",
+    readMins: 4,
+    content: [
+      { type: "p", text: "The Aroon indicator, developed by Tushar Chande, looks at a gold chart from an angle most tools ignore: time. Instead of measuring how far price travelled, it measures how many candles have passed since the highest high and the lowest low inside a chosen lookback period, commonly 25 candles. The result is two lines, Aroon Up and Aroon Down, each running from 0 to 100. When gold keeps making fresh highs, Aroon Up stays pinned near 100. When new lows keep appearing, Aroon Down does the same. When neither extreme is recent, both lines drift downward, which usually means the market is pausing or ranging." },
+      { type: "h2", text: "How the two lines are read" },
+      { type: "list", items: [
+        "Aroon Up near 100: the highest high of the period happened very recently, a sign of active upward pressure.",
+        "Aroon Down near 100: the lowest low is very recent, a sign of active downward pressure.",
+        "Both lines below 50: neither extreme is fresh, so the market has been consolidating rather than trending.",
+        "A crossover of the two lines can mark a possible change in which side is making new extremes.",
+        "The gap between the lines matters: a wide gap suggests one side clearly dominates, a narrow gap suggests balance.",
+      ] },
+      { type: "h2", text: "Why timing adds something price tools miss" },
+      { type: "p", text: "Momentum oscillators such as RSI describe the speed of recent gains and losses. Aroon describes the freshness of extremes. Gold can grind slowly higher for days with modest momentum readings while Aroon Up stays at 100, because every few candles produce a new period high. That picture tells a trader the uptrend is orderly and persistent, even if it is not dramatic. The opposite also happens after a news spike: one violent candle sets a high that price never revisits, and Aroon Up decays candle by candle, quietly warning that the move is ageing rather than continuing." },
+      { type: "h2", text: "Using Aroon without over-trusting it" },
+      { type: "p", text: "Aroon is a trend-state tool, not an entry signal. A sensible educational use is as a filter: if your plan only takes long setups in an uptrend, Aroon Up above 70 with Aroon Down below 30 is one objective way to define that condition on your chosen timeframe. In a sideways market both lines wander and cross often, and treating every cross as a trade idea produces noise. The lookback period also changes the story, so a 14-candle Aroon on a five-minute chart reacts far faster than the standard 25 on an hourly chart. Pick settings that match the timeframe you actually trade, then test them on demo." },
+      { type: "p", text: "A simple practice exercise: add Aroon to a gold chart, scroll back over the last month, and mark where one line stayed above 70 for long stretches. Compare those stretches with what market structure was doing, and note where both lines sagged during quiet ranges. That small study teaches the personality of the indicator better than any copied setting. Keep risk per trade small and fixed, and remember this article is education, not financial advice. Knowing how fresh the last high is never removes the risk of trading gold." },
+    ],
+  },
+  {
+    blog: "sales",
+    slug: "primebot-one-chart-one-bot-mt5-chart-window",
+    title: "One Chart, One Bot: Why Each PrimeBot Needs Its Own MT5 Chart Window",
+    excerpt:
+      "Attaching a second expert advisor to the same MT5 chart silently removes the first one. Here is the one-chart-one-bot rule and how to set up chart windows safely.",
+    category: "Setup Help",
+    date: "2026-12-26",
+    readMins: 4,
+    content: [
+      { type: "p", text: "One of the most confusing moments for a new PrimeBot owner happens quietly: the bot was running yesterday, and today it is simply gone from the chart. No error, no warning, just a clean chart and no trades. The usual cause is a MetaTrader 5 rule that surprises almost everyone once. A single chart window can hold only one expert advisor at a time. Attach a second EA, or drag a new one onto the same chart to test it, and MT5 replaces the first bot without asking. The old bot does not move somewhere else. It stops." },
+      { type: "h2", text: "The one-chart-one-bot rule in practice" },
+      { type: "list", items: [
+        "Each PrimeBot gets its own chart window, even if two bots trade the same symbol such as XAUUSD.",
+        "Each chart keeps its own timeframe, because the bot reads the candles of the chart it sits on.",
+        "Check the top-right corner of every chart: the bot name and a small icon show whether it is attached and allowed to trade.",
+        "Closing a chart window removes its bot, so tidy the workspace by minimising charts, not closing them.",
+        "Save the finished layout as an MT5 profile so one click restores every chart with its bot after a restart.",
+      ] },
+      { type: "h2", text: "Why this bites during testing" },
+      { type: "p", text: "The classic accident happens while comparing settings. An owner drags a freshly downloaded EA onto the live chart just to look at its inputs, intending to cancel, but clicks OK instead. The running PrimeBot is replaced instantly, and any open trades it was managing are left without their manager until the owner notices. The safe habit is simple: always open a brand-new chart window for testing, ideally on a demo account, and never drop an EA onto a chart that already carries a working bot. Thirty seconds of care prevents the most common self-inflicted outage we see." },
+      { type: "h2", text: "Setting up a clean multi-bot workspace" },
+      { type: "p", text: "If you run more than one PrimeBot, give the terminal a layout you can audit at a glance. One chart per bot, arranged in a row, each showing the correct symbol and timeframe, with the Experts and Journal tabs visible below. Distinct magic numbers per bot keep their trades separate in the history, and a saved profile means a VPS restart or an accidental close is a one-click recovery instead of a rebuild. After any change, walk the charts one by one and confirm the name in each corner before you walk away." },
+      { type: "p", text: "None of this is complicated, but it is exactly the kind of small operational detail that decides whether automation feels calm or chaotic. A bot can only manage trades while it is attached, on the right chart, with AutoTrading enabled. If your PrimeBot ever seems to have vanished, check the chart corner first, then the Journal tab for the removal message MT5 always leaves behind. And if the layout still looks wrong, send support a full-terminal screenshot; the chart windows in the picture usually tell the whole story at once." },
+    ],
+  },
 ];
 export function postsFor(blog: BlogKind): BlogPost[] {
   return BLOG_POSTS.filter((p) => p.blog === blog).sort((a, b) =>
