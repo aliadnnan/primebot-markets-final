@@ -3987,6 +3987,58 @@ export const BLOG_POSTS: BlogPost[] = [
       { type: "p", text: "None of this is complicated, but it is exactly the kind of small operational detail that decides whether automation feels calm or chaotic. A bot can only manage trades while it is attached, on the right chart, with AutoTrading enabled. If your PrimeBot ever seems to have vanished, check the chart corner first, then the Journal tab for the removal message MT5 always leaves behind. And if the layout still looks wrong, send support a full-terminal screenshot; the chart windows in the picture usually tell the whole story at once." },
     ],
   },
+  {
+    blog: "trading",
+    slug: "awesome-oscillator-explained-gold-traders-momentum",
+    title: "Awesome Oscillator Explained: How Gold Traders Read Momentum With Two Moving Averages",
+    excerpt:
+      "The Awesome Oscillator compares a fast and slow average of gold's midpoint price and plots the gap as a histogram. Here is what the bars actually tell you, and what they cannot.",
+    category: "Indicators",
+    date: "2026-12-28",
+    readMins: 4,
+    content: [
+      { type: "p", text: "The Awesome Oscillator, created by Bill Williams, has a playful name but a plain idea underneath. It takes the midpoint of each gold candle, the average of its high and low, then compares a fast 5-period simple moving average of those midpoints with a slower 34-period one. The difference between the two averages is plotted as a histogram around a zero line. When the fast average sits above the slow one, bars appear above zero and short-term momentum is stronger than the longer-term background. When it falls below, bars drop under zero. That is the whole calculation, and its simplicity is exactly why traders still keep it on their charts." },
+      { type: "h2", text: "How the histogram is read" },
+      { type: "list", items: [
+        "Bars above zero: recent midpoint prices are rising faster than the longer average, so buyers have the momentum advantage.",
+        "Bars below zero: recent midpoints are falling faster, so sellers hold the momentum advantage.",
+        "Growing bars: the gap between fast and slow averages is widening, which usually means momentum is accelerating.",
+        "Shrinking bars: the gap is narrowing, a sign momentum is cooling even if price has not turned yet.",
+        "A zero-line cross: the fast average has crossed the slow one, marking a shift in which side currently dominates.",
+      ] },
+      { type: "h2", text: "Why midpoint price, not closing price" },
+      { type: "p", text: "Most oscillators are built from closing prices. The Awesome Oscillator uses the midpoint of each candle instead, which softens the effect of one dramatic close and reflects where the whole candle actually traded. On gold, where a news spike can stretch a candle far beyond where most trading happened, that choice makes the histogram a little calmer than a close-based tool. It does not make it predictive. Like every moving-average tool, it describes the recent past with a lag, and the lag grows on higher timeframes. A zero-line cross on a five-minute chart and the same cross on an hourly chart are describing very different amounts of market movement." },
+      { type: "h2", text: "Using it without over-trusting it" },
+      { type: "p", text: "A sensible educational use is as a momentum filter rather than an entry trigger. If your plan only looks for long setups when momentum agrees, requiring Awesome Oscillator bars above zero is one objective way to define that condition. Divergence is the other classic observation: price makes a new high while the histogram makes a lower high, suggesting the push is losing energy. That is a warning to be careful, not an instruction to sell into a trend, because divergence can persist through several more highs in a strong gold move. In a sideways market the bars flip around zero repeatedly, and treating every cross as a trade idea produces noise and costs." },
+      { type: "p", text: "A simple practice exercise: add the Awesome Oscillator below a gold chart you already understand, keep the standard 5 and 34 settings, and mark the last month of zero-line crosses. Note what market structure was doing at each one: trending, ranging, or reacting to news. You will quickly see that the tool earns its keep in trends and chatters in ranges. Keep risk per trade small and fixed, test any idea on demo first, and remember this article is education, not financial advice. Momentum readings describe the market; they never remove the risk of trading gold." },
+    ],
+  },
+  {
+    blog: "sales",
+    slug: "primebot-mt5-algo-trading-button-autotrading-off",
+    title: "The MT5 Algo Trading Button: Why PrimeBot Stops Trading When It Is Off",
+    excerpt:
+      "PrimeBot can be attached, configured and showing a smiley face, yet place no trades at all. The usual culprit is one button in the MT5 toolbar. Here is how it works.",
+    category: "Setup Help",
+    date: "2026-12-28",
+    readMins: 4,
+    content: [
+      { type: "p", text: "Few support messages are as common, or as easy to fix, as this one: the bot is on the chart, the settings look right, but nothing trades. In MetaTrader 5, an expert advisor needs permission at two levels before it can open or manage a trade. The first is inside the bot's own settings, where algorithmic trading must be allowed for that chart. The second is a single master switch in the main toolbar labelled Algo Trading. If that button is off, every expert advisor in the terminal is muted at once, no matter how carefully each one was set up. PrimeBot is not broken in that moment. It is simply not allowed to act." },
+      { type: "h2", text: "The two permissions, in order" },
+      { type: "list", items: [
+        "Toolbar Algo Trading button: the master switch for the whole terminal. Green means bots may trade, red means none may.",
+        "Per-chart setting: when attaching PrimeBot, the Allow Algo Trading option in its settings must be ticked for that chart.",
+        "The chart-corner icon: a small symbol beside the bot name shows at a glance whether trading is currently permitted.",
+        "The Experts tab: MT5 writes a clear journal message whenever a bot is blocked from trading, so check there first.",
+        "After a restart or update, re-check both switches before assuming anything else is wrong.",
+      ] },
+      { type: "h2", text: "Why the button gets switched off by accident" },
+      { type: "p", text: "The Algo Trading button sits in the toolbar where a stray click can toggle it, and it can also change state when a terminal restarts, when a profile loads, or when someone pauses trading to adjust settings and forgets to switch it back on. There is a subtler trap too. Turning the button off does not close open trades; it only stops the bot from managing them. A basket that needed its normal management is left sitting unmanaged while the owner believes everything is paused safely. If you ever switch it off deliberately, know exactly which open trades exist and who is watching them while the bot cannot." },
+      { type: "h2", text: "A thirty-second check before you worry" },
+      { type: "p", text: "When PrimeBot seems quiet, run the same short routine every time. Look at the toolbar button and confirm it shows trading as enabled. Look at the chart corner and confirm the bot name and permission icon are present. Open the Experts and Journal tabs and read the most recent messages, because MT5 almost always explains a block in plain words. Only after those three checks should you look deeper at symbol, timeframe or settings. That order saves hours, because the most common cause is also the quickest to see once you know where to look." },
+      { type: "p", text: "Automation feels calm when the small operational details are habits rather than mysteries. Make the Algo Trading button part of your daily glance at the terminal, especially after restarts, updates or VPS maintenance. If the button is on, the chart icon is right and the journal still shows a problem, send support a full-terminal screenshot including the toolbar and the Experts tab. With those two areas visible, the cause is usually obvious in seconds, and you will be trading again without guesswork." },
+    ],
+  },
 ];
 export function postsFor(blog: BlogKind): BlogPost[] {
   return BLOG_POSTS.filter((p) => p.blog === blog).sort((a, b) =>
