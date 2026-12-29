@@ -4039,6 +4039,58 @@ export const BLOG_POSTS: BlogPost[] = [
       { type: "p", text: "Automation feels calm when the small operational details are habits rather than mysteries. Make the Algo Trading button part of your daily glance at the terminal, especially after restarts, updates or VPS maintenance. If the button is on, the chart icon is right and the journal still shows a problem, send support a full-terminal screenshot including the toolbar and the Experts tab. With those two areas visible, the cause is usually obvious in seconds, and you will be trading again without guesswork." },
     ],
   },
+{
+    blog: "trading",
+    slug: "fractals-indicator-explained-gold-traders-swing-points",
+    title: "Fractals Indicator Explained: How Gold Traders Mark Swing Highs and Lows",
+    excerpt:
+      "The Fractals indicator stamps an arrow on every five-candle turning point on a gold chart. Here is what those arrows mean, why they appear late, and how traders use them honestly.",
+    category: "Indicators",
+    date: "2026-12-29",
+    readMins: 4,
+    content: [
+      { type: "p", text: "Open a gold chart with the Fractals indicator switched on and you will see small arrows sitting above some candle highs and below some candle lows. Bill Williams built the tool on a simple observation: markets do not move in straight lines, they swing. A fractal marks a swing point, a place where price pushed to a local extreme and then turned back. There is no prediction inside it and no secret formula. It is a labelling tool, and used that way it can bring real order to a messy XAUUSD chart." },
+      { type: "h2", text: "The five-candle rule" },
+      { type: "list", items: [
+        "An up fractal forms when the middle candle has the highest high of five consecutive candles, with two lower highs on each side.",
+        "A down fractal forms when the middle candle has the lowest low of five, with two higher lows on each side.",
+        "Because two candles must print after the extreme, the arrow is only confirmed two candles later. It always appears late.",
+        "On a one-minute chart fractals mark tiny wiggles; on an hourly or four-hour chart they mark swings most traders can actually see.",
+        "A fractal is a record of where price turned, not a promise that it will turn there again.",
+      ] },
+      { type: "h2", text: "Why traders keep them on the chart" },
+      { type: "p", text: "The honest use of fractals is structure. A sequence of up fractals, each higher than the last, with down fractals also rising, is an uptrend drawn for you. When that staircase breaks, something has changed. Many gold traders also use the most recent fractal levels as reference points: a break above the last up fractal shows buyers have taken out a prior swing high, while the last down fractal is a natural place to measure where a pullback stopped. None of this tells you what happens next. It tells you, precisely and without argument, where the turning points were, which is the raw material every trend or breakout plan is built from." },
+      { type: "h2", text: "The two traps to avoid" },
+      { type: "p", text: "The first trap is trading the arrow itself. Because confirmation needs two more candles, the move away from the extreme has often already travelled a good distance, especially on fast gold timeframes. Entering simply because an arrow printed means entering late, with the stop needing to sit beyond the fractal, which is usually far away. The second trap is noise. In a sideways range fractals print constantly, above and below, marking swings that mean nothing. The tool does not know the difference between a trend and a range; that judgement is still yours, and it is exactly where most fractal-based plans succeed or fail." },
+      { type: "p", text: "A simple practice exercise: put fractals on an hourly gold chart, hide every other indicator, and describe the last two weeks only in fractal language. Where did the staircase rise, where did it flatten, and where did it break? That description is market structure, learned without a single prediction. Keep risk per trade small and fixed, test any idea on demo first, and remember this article is education, not financial advice. Fractals label the swings; they never remove the risk of trading gold." },
+    ],
+  },
+{
+    blog: "sales",
+    slug: "primebot-mt5-data-folder-experts-folder-explained",
+    title: "Where PrimeBot Lives in MT5: The Data Folder and Experts Folder Explained",
+    excerpt:
+      "PrimeBot is not inside the MT5 program folder. Here is where MetaTrader 5 actually stores expert advisors, how to open that folder in two clicks, and why it matters.",
+    category: "Setup Help",
+    date: "2026-12-29",
+    readMins: 4,
+    content: [
+      { type: "p", text: "A question we hear from new owners sounds simple: I downloaded PrimeBot, so where do I put it? The confusion is understandable, because MetaTrader 5 does not keep expert advisors in the folder where the program itself is installed. MT5 keeps your personal files, including bots, indicators, templates and profiles, in a separate data folder, usually buried deep inside your Windows user profile. Putting the PrimeBot file in the program folder does nothing at all. Putting it in the right sub-folder of the data folder is the whole installation." },
+      { type: "h2", text: "Opening the right folder, the reliable way" },
+      { type: "list", items: [
+        "In MT5, click File, then Open Data Folder. Windows Explorer opens exactly where this terminal keeps its files.",
+        "Open MQL5, then Experts. That Experts folder is where the PrimeBot file belongs.",
+        "After copying the file in, restart MT5 or right-click Expert Advisors in the Navigator and choose Refresh.",
+        "PrimeBot should now appear in the Navigator list, ready to drag onto a chart.",
+        "Never guess the path by hand. Each MT5 installation has its own data folder with a long coded name, and File, Open Data Folder always finds the correct one.",
+      ] },
+      { type: "h2", text: "Why this matters beyond installation" },
+      { type: "p", text: "Knowing the data folder pays off again and again. When you back up your setup, this is the folder worth copying. When you move to a VPS or a new computer, the Experts folder, your saved .set settings files and your chart profiles all live here. When support asks which version of a file you are running, the file in this folder is the one that counts, not an older copy sitting in Downloads. And if you run two MT5 terminals from different brokers, each has its own separate data folder, so a bot installed in one terminal will not appear in the other until you copy it across." },
+      { type: "h2", text: "Two mistakes to avoid" },
+      { type: "p", text: "The first is copying the file while MT5 is closed, then hunting through Explorer for a folder with a coded name and choosing the wrong terminal's folder. Always open the folder from inside the terminal you actually trade on. The second is leaving several old versions of the same bot in Experts with similar names, then dragging the wrong one onto a live chart. Keep one current file, rename or remove the rest, and check the bot name in the chart corner after attaching. Small housekeeping, but it prevents the classic mystery of a bot behaving like last month's version." },
+      { type: "p", text: "None of this changes what PrimeBot does once it is running, and no folder trick changes the risk of trading. What it does is remove the most common installation stumble before it costs you an evening. If PrimeBot still does not appear in the Navigator after a refresh, send support a screenshot of your Experts folder and the Navigator panel together. With those two visible, the cause is usually obvious in seconds, and you will be set up without guesswork." },
+    ],
+  },
 ];
 export function postsFor(blog: BlogKind): BlogPost[] {
   return BLOG_POSTS.filter((p) => p.blog === blog).sort((a, b) =>
